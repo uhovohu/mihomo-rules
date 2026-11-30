@@ -61,8 +61,6 @@ payload:
   - +.tauri.app
 
   # ── 开发文档和教程 ──
-  - +.developer.mozilla.org
-  - +.mdn.dev
   - +.devdocs.io
   - +.caniuse.com
   - +.w3schools.com
