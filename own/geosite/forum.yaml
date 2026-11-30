@@ -15,3 +15,9 @@ payload:
   - +.lowendtalk.com
   - +.lowendbox.com         # LowEndTalk 姊妹站
   - +.vanillicon.com        # 论坛头像
+
+  # ── 论坛帖子里的图床 ──
+  - +.abcds.de
+  - +.imgdd.cc
+  - +.imgdd.com
+  - +.122808.xyz

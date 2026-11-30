@@ -159,6 +159,8 @@ rule-providers:
 | vps | VPS 商家、VPS 比价、中转面板官网 | 本仓库 |
 | forum | VPS 及网络技术论坛 | 本仓库 |
 | airport | 代理服务测评站点 | 本仓库 |
+| oracle | 甲骨文（Oracle 云） | 上游 |
+| mozilla | Mozilla（Firefox） | 上游 |
 | proxy-misc | 其他海外网站：划词翻译、BlackBerry、油猴、部分 Mac 软件作者站点 | 本仓库 |
 | microsoft | Microsoft 全系服务：Windows、Office、Bing、Azure、Copilot（GitHub、VS Code 另有文件） | 上游 − github、vscode、connectivity-check |
 | apple | Apple 全系服务：iCloud、App Store、Apple Music、系统更新、推送，含 CDN 别名 | 上游 |
@@ -222,6 +224,7 @@ rule-providers:
 | geetest | 极验验证码 | 上游 |
 | ishumei | 数美风控 | 上游 |
 | cn-misc | 上游没有单独文件的国内小应用和服务，如金十数据、Bark 推送、Go 镜像 | 本仓库 |
+| jushuitan | 聚水潭 ERP | 上游 |
 | cn-misc-realip | 其他国内服务：向日葵远控、微店、唯品会、税务、公安一网通办 | 本仓库 |
 | saas@cn | 国内通用第三方服务：多个 App 共用的 SDK、SaaS 接口，如 MobTech、DCloud、网易易盾 | 本仓库 |
 | tencent@cn | 腾讯国内部分（微信另有文件） | 上游 − tencent@!cn、wechat |

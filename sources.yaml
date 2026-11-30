@@ -107,6 +107,8 @@ geosite:
   vps: {own: true}
   forum: {own: true}
   airport: {own: true}
+  oracle: {}
+  mozilla: {}
   proxy-misc: {own: true}
   microsoft: {minus: [github, vscode, connectivity-check]}
   apple: {}
@@ -168,6 +170,7 @@ geosite:
   ishumei: {}
   cn-misc: {own: true}
   cn-misc-realip: {own: true}
+  jushuitan: {}
   saas@cn: {own: true}
   tencent@cn: {from: tencent, minus: [tencent@!cn, wechat]}
   alibaba@cn: {from: alibaba, minus: [alibaba@!cn]}

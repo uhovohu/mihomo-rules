@@ -34,6 +34,8 @@ payload:
 
   # ── 代理客户端 ──
   - +.clash.md             # Clash for Apple 客户端官网
+  - +.nssurge.com          # Surge 官网
+  - +.clashmi.app          # Clash Mi 客户端（含它的加密 DNS）
 
   # ── 博客 ──
   - +.wildprobe.com        # 野生网管 网络博客
@@ -76,3 +78,16 @@ payload:
   - +.nicnames.com
   - cdn96615.cdn.mn        # 邮件图片（CDN.MN 图片加速，NicNames 旗下）
   - +.dm.ua                # 邮件里连的地址
+
+  # ── 零散海外网站 ──
+  - +.zoom.us              # Zoom
+  - +.signal.org           # Signal
+  - +.medium.com           # Medium
+  - +.quora.com            # Quora
+  - +.producthunt.com      # Product Hunt
+  - +.crunchyroll.com      # Crunchyroll
+  - +.kali.download        # Kali Linux 下载
+  - +.pixpix.com
+  - play.liyue.io
+  - +.runaway.rip
+  - s.cfn.pp.ua

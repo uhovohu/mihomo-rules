@@ -184,3 +184,7 @@ payload:
 
   # ── 抖音小游戏（个人开发者）；目前只见抖音调用 ──
   - +.cjs001.com
+
+  # ── 抖音视频 CDN ──
+  - +.douyincdn.com
+  - +.aigccdn.com

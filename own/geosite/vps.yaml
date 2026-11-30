@@ -27,3 +27,10 @@ payload:
   - +.spaceship.com        # Spaceship 域名注册商
   - +.spaceship-cdn.com    # Spaceship 静态资源
   - +.engagement.ai        # 在线客服插件；通用第三方服务（海外），目前只见 Spaceship 调用
+
+  # ── VPS 商家（续）──
+  - +.vmiss.com            # VMISS
+  - +.hostinger.com        # Hostinger
+  - +.hostingerapp.com     # Hostinger
+  - +.dmit.io              # DMIT
+  - +.dmit.click           # DMIT 邮件

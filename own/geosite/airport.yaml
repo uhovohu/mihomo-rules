@@ -1,3 +1,7 @@
 # 机场：机场官网、机场测评
 payload:
   - www.haitunt.org        # 海豚测评（机场合集）
+
+  # ── EasyInternet 机场 ──
+  - +.epayudt.com          # 付款接口
+  - +.5bx6h.net            # 付款跳转页

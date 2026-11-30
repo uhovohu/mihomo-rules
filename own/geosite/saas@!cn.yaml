@@ -84,3 +84,38 @@ payload:
 
   # ── Contentful（网站内容管理的图片 CDN）──
   - +.ctfassets.net                        # OpenAI 网页、X 在用
+
+  # ── HubSpot（营销表单、统计）──
+  - +.hubspot.com
+  - +.hs-scripts.com
+  - +.hsforms.com
+  - +.hsforms.net
+  - +.hubapi.com
+  - +.hs-analytics.net
+  - +.hs-banner.com
+  - +.hsadspixel.net
+
+  # ── Mandrill（Mailchimp 发信）──
+  - +.mandrillapp.com
+
+  # ── Crisp（网页在线客服）──
+  - +.crisp.chat
+
+  # ── Axeptio（Cookie 同意弹窗）──
+  - +.axept.io
+  - +.axeptio.tech
+
+  # ── Netlify（网页性能统计）──
+  - +.nsvcs.net
+
+  # ── Shopify（网店平台）──
+  - +.shopify.com
+
+  # ── Snap Kit（Snapchat 登录组件）──
+  - +.snapkit.com
+
+  # ── Peraichi（日本建站平台）──
+  - +.peraichi.com
+
+  # ── FONTPLUS（日本网页字体）──
+  - +.fontplus.jp

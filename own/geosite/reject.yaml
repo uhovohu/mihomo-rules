@@ -94,3 +94,16 @@ payload:
 
   # ── 被投毒的公共脚本 ──
   - +.polyfill.io                     # 2024 年域名易主后投放过恶意代码
+
+  # ── 360 广告 ──
+  - +.mediav.com
+
+  # ── 广告追踪 ──
+  - +.stackadapt.com
+  - +.qvdt3feo.com
+
+  # ── PCDN（借用户设备分发流量，抖音在用；拦掉后换回正规 CDN）──
+  - +.ydycdn.cn
+  - +.wuchuyun.com
+  - +.bjmxy.net
+  - +.kjykcdn.com

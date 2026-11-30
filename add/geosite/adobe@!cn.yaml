@@ -1,0 +1,7 @@
+payload:
+
+  # ── Adobe Desktop Service（Creative Cloud 扩展）──
+  - +.adobecces.com
+
+  # ── Photoshop 的报错上报（带专属编号）──
+  - o1383653.ingest.us.sentry.io

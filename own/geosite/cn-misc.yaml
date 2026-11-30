@@ -76,6 +76,11 @@ payload:
   # ── 唯品会 ──
   - +.vip.com
   - +.appsimg.com
+  - +.vipstatic.com
+  - +.vpimg1.com
+  - +.vpimg2.com
+  - +.vpimg3.com
+  - +.vpimg4.com
 
   # ── 微店 ──
   - +.weidian.com
@@ -120,3 +125,21 @@ payload:
 
   # ── 归属未知：园林绿化公司网站；只见 iPhone 连过一次 ──
   - +.baixingyllh.com
+
+  # ── 交管 12123 ──
+  - +.122.gov.cn
+
+  # ── 国家电网 ──
+  - +.sgcc.com.cn
+
+  # ── 生活缴费（邦道科技）──
+  - +.bangdao-tech.com
+
+  # ── DYYY（抖音插件）的视频解析接口；服务器在香港，直连能通 ──
+  - +.qsy.ink
+
+  # ── NextTrace 路由追踪（查 IP 归属地）；服务器在美国，直连能通 ──
+  - +.nxtrace.org
+
+  # ── 小桑的个人站（古诗文起名）──
+  - +.xiaosang.net

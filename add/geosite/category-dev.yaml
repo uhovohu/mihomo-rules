@@ -100,3 +100,6 @@ payload:
   - +.ssllabs.com
   - +.mxtoolbox.com
   - +.dnschecker.org
+
+  # ── Mintlify 开发文档站 CDN ──
+  - +.mintcdn.com
