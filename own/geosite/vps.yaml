@@ -34,3 +34,17 @@ payload:
   - +.hostingerapp.com     # Hostinger
   - +.dmit.io              # DMIT
   - +.dmit.click           # DMIT 邮件
+  - +.moonvm.com           # MoonVM
+  - +.flawlessnode.com     # FlawlessNode
+  - +.fachost.cloud        # Fachost
+  - +.isif.net             # ISIF
+  - +.szcdn.com            # 九曲云
+  - +.bandwagonhost.com    # 搬瓦工
+  - +.v.ps                 # V.PS
+  - +.claw.cloud           # ClawCloud
+  - +.racknerd.com         # RackNerd
+  - +.netcup.de            # netcup
+
+  # ── VPS 工具（续）──
+  - +.peeringdb.com        # PeeringDB 机房网络数据库
+  - +.flagsapi.com         # 国旗图标接口，VPS 商家页面在用

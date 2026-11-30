@@ -85,3 +85,13 @@ payload:
   - +.grammarly.com
   - +.gamma.app
   - +.otter.ai
+
+  # ── AI 搜索接口 ──
+  - +.exa.ai               # Exa
+  - +.parallel.ai          # Parallel
+  - +.tavily.com           # Tavily
+  - +.keenable.ai          # Keenable
+  - +.search.brave.com     # Brave 搜索 API
+
+  # ── AI 接口中转 ──
+  - +.boft.ai              # Bank of Token

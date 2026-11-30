@@ -44,3 +44,10 @@ payload:
   # ── GMGN（链上交易平台）──
   - +.gmgn.mobi
   - +.wsrv.nl                      # 图片代理；通用第三方服务（海外），目前只见 GMGN 调用
+
+  # ── 加密货币研究、数据站 ──
+  - +.glassnode.com        # Glassnode 链上数据
+  - +.bitbo.io             # Bitbo 比特币数据
+  - +.sosovalue.com        # SoSoValue ETF 数据
+  - +.farside.co.uk        # Farside ETF 资金流
+  - +.tftc.io              # TFTC 比特币资讯

@@ -94,6 +94,7 @@ payload:
   - +.hs-analytics.net
   - +.hs-banner.com
   - +.hsadspixel.net
+  - +.hscollectedforms.net
 
   # ── Mandrill（Mailchimp 发信）──
   - +.mandrillapp.com
@@ -119,3 +120,18 @@ payload:
 
   # ── FONTPLUS（日本网页字体）──
   - +.fontplus.jp
+
+  # ── WorkOS（登录）──
+  - +.workos.com
+
+  # ── Pylon（网页在线客服）──
+  - +.usepylon.com
+
+  # ── Orb（计费）──
+  - +.withorb.com
+
+  # ── imgix（图片 CDN）──
+  - +.imgix.net
+
+  # ── visitors.now（访客统计）──
+  - +.visitors.now

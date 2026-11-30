@@ -10,3 +10,6 @@ payload:
   # ── PPIO 派欧云 ──
   - +.ppio.cn
   - +.ppio.com
+
+  # ── MiniMax ──
+  - +.minimax.cn

@@ -91,3 +91,29 @@ payload:
   - play.liyue.io
   - +.runaway.rip
   - s.cfn.pp.ua
+
+  # ── Mac 软件站 ──
+  - +.macked.app
+
+  # ── 遥控搭子（蓝牙遥控器做语音输入键）──
+  - +.zfdang.com
+
+  # ── Last.fm 听歌记录 ──
+  - +.audioscrobbler.com
+  - +.musicbrainz.org
+
+  # ── 零散海外网站（续）──
+  - +.llmbenchmark.ai
+  - +.llmleaderboard.com
+  - +.mlq.ai
+  - +.theopenweights.com
+  - +.upcurrent.dev
+  - +.acecloud.ai
+  - +.tbench.ai
+  - +.harborframework.com
+  - +.svgl.app
+  - +.ishares.com          # iShares（贝莱德 ETF）
+  - +.bls.gov              # 美国劳工统计局
+  - +.bea.gov              # 美国经济分析局
+  - +.federalreserve.gov   # 美联储
+  - +.trumpcard.gov
