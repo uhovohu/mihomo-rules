@@ -170,6 +170,23 @@ def count_prev(path):
     return sum(1 for l in path.read_text(encoding="utf-8").splitlines() if ENTRY.match(l)) if path.exists() else 0
 
 
+def drop_upstream_overlap(kind, results, spec):
+    """上游原样的条目跟我们写的（add、own）一模一样 → 从上游那份踢掉，保留我们的定法
+    两边都是我们写的不在这里处理，留给 check_overlap 报错；check: false 的不动"""
+    names = [n for n in results if not spec[n].get("fallback") and spec[n].get("check", True)]
+    ours = {}
+    for n in names:
+        for e in results[n]["ours"]:
+            ours.setdefault(e, n)
+    for n in names:
+        r = results[n]
+        hit = [e for e in r["entries"] if e in ours and ours[e] != n and e not in r["ours"]]
+        for e in hit:
+            r["entries"].remove(e)
+            r["body"].remove(f"  - {e}")
+            print(f"  上游撞车：{kind}/{n} 踢掉 {e}（我们写在 {ours[e]}）")
+
+
 def check_overlap(kind, results, spec):
     """我们写的条目（add、own）跟别的成品一模一样 → 返回列表；后缀覆盖只打印
     上游跟上游之间不查；check: false 的（拦截、只用于嗅探的）有意重叠，不查"""
@@ -227,6 +244,7 @@ def main():
         b = Builder(a.root, upstream, kind, spec)
         order = b.normal + [n for n in spec if n not in b.normal and "url" not in spec[n]]
         results = {n: b.build(n) for n in order}
+        drop_upstream_overlap(kind, results, spec)
         outdir = a.out / "geo" / kind
         outdir.mkdir(parents=True, exist_ok=True)
 
