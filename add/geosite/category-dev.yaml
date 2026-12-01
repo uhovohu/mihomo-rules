@@ -101,3 +101,6 @@ payload:
 
   # ── Mintlify 开发文档站 CDN ──
   - +.mintcdn.com
+
+  # ── Iconify 图标接口 ──
+  - +.iconify.design

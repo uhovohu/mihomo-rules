@@ -48,3 +48,8 @@ payload:
   # ── VPS 工具（续）──
   - +.peeringdb.com        # PeeringDB 机房网络数据库
   - +.flagsapi.com         # 国旗图标接口，VPS 商家页面在用
+  - +.dartnode.com         # DartNode
+  - +.datawavetechnologies.com   # DataWave
+  - +.datawave.sh          # DataWave
+  - +.zgovps.com           # ZGOVPS
+  - +.plesk.com            # Plesk 建站面板

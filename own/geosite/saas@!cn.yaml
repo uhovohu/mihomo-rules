@@ -135,3 +135,24 @@ payload:
 
   # ── visitors.now（访客统计）──
   - +.visitors.now
+
+  # ── AddToAny（网页分享按钮）──
+  - +.addtoany.com
+
+  # ── Mapbox（地图）──
+  - +.mapbox.com
+
+  # ── AppsFlyer（App 推广统计）──
+  - +.appsflyer.com
+
+  # ── EMQX 云（消息推送）──
+  - +.emqxsl.com
+
+  # ── Data Theorem（App 防护）──
+  - +.securetheorem.com
+
+  # ── Frankfurter（汇率接口）──
+  - +.frankfurter.dev
+
+  # ── Healthchecks（定时任务监控）──
+  - +.healthchecks.io

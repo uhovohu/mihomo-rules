@@ -26,3 +26,4 @@ payload:
   - +.dyno.gg
   - +.findadiscord.com
   - +.mee6.xyz
+  - o22381.ingest.us.sentry.io                                # 报错上报（另一个编号）

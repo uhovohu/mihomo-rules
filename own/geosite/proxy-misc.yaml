@@ -52,6 +52,7 @@ payload:
   # ── 维基百科 ──
   - +.wikipedia.org
   - +.wikimedia.org
+  - +.wmlabs.net           # Wikimedia 头像服务
 
   # ── F6S 软件评测、优惠站 ──
   - +.f6s.com
@@ -94,6 +95,7 @@ payload:
 
   # ── Mac 软件站 ──
   - +.macked.app
+  - +.macked.site
 
   # ── 遥控搭子（蓝牙遥控器做语音输入键）──
   - +.zfdang.com
@@ -117,3 +119,74 @@ payload:
   - +.bea.gov              # 美国经济分析局
   - +.federalreserve.gov   # 美联储
   - +.trumpcard.gov
+  - +.yandex.com           # Yandex
+  - +.yandex.ru
+  - +.yastatic.net
+  - +.dr.yandex.net
+  - +.egress.yandex.net
+  - +.s3.yandex.net
+  - +.cdn.yandex.net
+  - +.vocus.cc
+  - +.http.cat
+  - +.ifreesite.com
+  - +.addus.info
+  - +.luchibb.com
+  - +.luchibb.cc
+  - +.16688.store
+  - +.orimg.com
+  - +.priceai.cc
+  - +.amontlabs.com
+  - +.boomboom.nyc.mn
+  - +.f1shyu.com
+  - +.cirg.org
+  - +.yahooapis.jp
+  - +.effirst.com
+  - +.dv.tech
+
+  # ── PopClip（Mac 划词工具）──
+  - +.popclip.app
+  - +.pilotmoon.com
+
+  # ── Typeface（Mac 字体管理）──
+  - +.typefaceapp.com
+
+  # ── NuPhy 键盘驱动 ──
+  - +.nuphyio.com
+
+  # ── AirDroid ──
+  - +.airdroid.com
+
+  # ── 字体下载站 ──
+  - +.fontge.com
+  - +.mostfont.com
+  - +.fontpark.net
+  - +.fontpark.com
+  - +.freefonts.top
+  - +.ttfont.com
+  - +.ztxz.net
+  - +.yofont.com
+  - +.fontru.com
+  - +.zhaozi.org
+  - +.meishuzi.com
+  - +.0font.com
+  - +.cnprint.org
+  - +.zmthome.com
+
+  # ── 网盘搜索、软件下载 ──
+  - +.pansou.app
+  - +.haisou.cc
+  - +.haisou.win
+  - +.shenzjd.com
+  - +.30405.com
+
+  # ── iOS 越狱、装机工具（海外）──
+  - +.twoyi.app
+  - +.twoyi.ai
+  - +.uptodown.com
+  - +.utdstc.com           # Uptodown 静态资源
+  - +.palera.in            # palera1n 越狱
+  - +.apdoilaan.work       # iosdump
+  - +.bilin.eu.org
+  - +.ssm.codes
+  - +.meowing.de           # cobalt 视频下载
+  - +.patriick.dev         # cobalt 视频下载

@@ -4,6 +4,7 @@ payload:
   - +.stripe.network        # Stripe 风控（Radar 设备信号）
   - +.stripecdn.com         # Stripe 静态资源
   - stripe-camo.global.ssl.fastly.net   # Stripe 图片代理
+  - +.dyneti.com           # Dyneti 银行卡风控
   - +.stripe.global         # Stripe
   - +.link.com              # Stripe Link 快捷支付
   - +.adyen.com             # Adyen 支付

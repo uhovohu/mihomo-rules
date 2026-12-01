@@ -107,3 +107,21 @@ payload:
   - +.wuchuyun.com
   - +.bjmxy.net
   - +.kjykcdn.com
+
+  # ── 网页广告跳转 ──
+  - +.netamerro.com
+  - +.toplakehorizon.com
+  - +.popin.cc
+  - +.mostanswer.com
+
+  # ── 360 广告（续）──
+  - +.union.360.cn
+
+  # ── PCDN（续）──
+  - +.smogflycloud.com
+
+  # ── MuMu 模拟器发出的乱码域名 ──
+  - bbbbbbbbbbbbbbbbbb
+  - bbbbbbbbbbbbbbbbbbbb
+  - cccccccccccccccccc
+  - cccccccccccccccccccc

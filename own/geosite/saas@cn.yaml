@@ -13,3 +13,6 @@ payload:
   # ── 服务商不明（抖音、小红书都在连）──
   - +.tianwenca.com
   - +.xinqiucc.com
+
+  # ── 51.la（网站统计）──
+  - +.51.la
