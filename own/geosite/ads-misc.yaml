@@ -30,6 +30,8 @@ payload:
   - track.i.ng                             # i.ng 追踪
   - +.scarabresearch.com                  # Emarsys（SAP）营销追踪
   - +.impactradius-event.com               # Impact 联盟营销事件上报
+  - +.pxf.io                               # Impact 联盟营销跳转链接
+  - +.ojrq.net                             # Impact 联盟营销追踪
   - +.upsellit.com                         # UpSellit 再营销弹窗
   - +.wizrocketmail.net                    # CleverTap 邮件打开追踪
   - +.t.eloqua.com                         # Oracle Eloqua 邮件打开追踪
