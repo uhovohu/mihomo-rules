@@ -2,6 +2,7 @@
 payload:
   # ── 划词翻译 ──
   - +.www.hcfy.ai
+  - +.trancy.org           # Trancy 双语字幕插件
 
   # ── Mac 软件作者的个人站 ──
   - +.qiuchenly.us.kg
@@ -60,6 +61,7 @@ payload:
   # ── 礼品卡网站 ──
   - +.opentherank.com      # 礼品卡比价
   - +.turgame.com          # Turgame（土耳其）
+  - +.bitrefill.com        # Bitrefill（加密货币买礼品卡）
   - +.turdigital.com       # Turdigital（土耳其）
   - +.oyunfor.com          # Oyunfor（土耳其）
   - +.pockyt.io            # Pockyt
@@ -190,3 +192,6 @@ payload:
   - +.ssm.codes
   - +.meowing.de           # cobalt 视频下载
   - +.patriick.dev         # cobalt 视频下载
+
+  # ── Nektony（Mac 工具软件）──
+  - +.nektony.com

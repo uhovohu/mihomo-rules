@@ -156,3 +156,6 @@ payload:
 
   # ── Healthchecks（定时任务监控）──
   - +.healthchecks.io
+
+  # ── Pusher（网页实时推送）──
+  - +.pusher.com
