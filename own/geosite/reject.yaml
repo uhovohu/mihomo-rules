@@ -87,7 +87,6 @@ payload:
 
   # ── 插件迷 ──
   - weather-api.extfans.com
-  - 1e10adc3949ba59abn6ubiemehc32r7pac5wsxhdwwq.dahhxxttxs.com  # 未知
 
   # ── Apple ──
   - fides-pol.apple.com                   # 未知测试中
@@ -142,6 +141,22 @@ payload:
   - +.qiezibenpao.com                  # cf-gl 调度接口
   - +.jomoxc.com                       # 百度「xcdn 产品服务」
   - +.hanhuish.cn                      # 上海汉汇网络科技
+
+  # ── 疑似 PCDN（原收在字节规则「抖音 PCDN/调度轮换域」；子域名随机、数量多；近期报告和日志里没见在连，一并拦）──
+  - +.pkoplink.com                     # 社区清单标「流氓必屏蔽」
+  - +.ydycdn.com                       # 跟已拦的 ydycdn.cn 同名
+  - +.cjjd14.com
+  - +.qtaeixd.com
+  - +.dahhxxttxs.com                   # 插件迷（extfans）也连过
+  - +.z1cdn.com
+  - +.sjxydc.com
+  - +.yslidc.com
+  - +.wmzfylgdsz.com
+  - +.dizgslb.com
+  - +.wuchuyun.net                     # 跟已拦的 wuchuyun.com 同名
+  - +.hnzkclouds.com                   # 社区清单（Womsxd）收录
+  - +.jikeiot.cloud
+  - +.ugsdk.cn
 
   # ── MuMu 模拟器发出的乱码域名 ──
   - bbbbbbbbbbbbbbbbbb
