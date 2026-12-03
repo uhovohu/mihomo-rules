@@ -8,3 +8,7 @@ payload:
 
   # ── X Money 的报错上报（带专属编号）──
   - o438986.ingest.sentry.io
+
+  # ── Grok App 用到的第三方服务 ──
+  - +.hightouch-events.com        # Hightouch 事件收集；通用第三方服务（海外），目前只见 Grok 调用
+  - +.braze.com                   # Braze 推送、站内消息；通用第三方服务（海外），目前只见 Grok 调用

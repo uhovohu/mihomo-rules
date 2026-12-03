@@ -132,3 +132,7 @@ payload:
   - +.tiktokcdn.com.w.kunlunsl.com
   - +.ttlivecdn.com.ecdnx.com
   - +.ttlivecdn.com.wsdvs.com
+
+  # ── TikTok App 用到的第三方服务 ──
+  - +.snapkit.com                 # Snap Kit（Snapchat 登录组件）；通用第三方服务（海外），目前只见 TikTok 调用
+  - +.appsflyer.com               # AppsFlyer 推广统计；通用第三方服务（海外），目前只见 TikTok 调用

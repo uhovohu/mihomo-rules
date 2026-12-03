@@ -1,9 +1,5 @@
 # 海外通用第三方服务：多个 App 共用的 SDK、SaaS 接口
 payload:
-  # ── Sentry（报错上报，公共入口）──
-  - ingest.sentry.io                       # 不带客户编号的公共入口；带编号的各归各家
-  - sentry.io                              # 只收主域本身
-
   # ── Segment（数据统计，Twilio 旗下）──
   - +.segment.io
 
@@ -18,16 +14,6 @@ payload:
   - +.cookielaw.org                        # Cookie 同意弹窗 CDN
   - +.onetrust.com
   - +.onetrust.io                          # 同意数据上报
-
-  # ── Hightouch（事件收集）──
-  - +.hightouch-events.com
-
-  # ── Braze（用户触达：推送、站内消息）──
-  - +.braze.com
-
-  # ── Statsig（功能开关、AB 测试）──
-  - +.featureassets.org                    # Statsig 备用接口域名
-  - +.prodregistryv2.org                   # Statsig 备用接口域名
 
   # ── tawk.to（网页在线客服）──
   - +.tawk.to
@@ -44,9 +30,6 @@ payload:
   # ── 公共前端 CDN ──
   - +.jsdelivr.net                         # jsDelivr
   - +.unpkg.com                            # unpkg（npm 包 CDN）；mihomo 网页面板的字体从这里加载
-
-  # ── Klipy（GIF 搜索接口）──
-  - +.klipy.com
 
   # ── 公共图床（论坛、网页贴图常用）──
   - +.postimg.cc                           # Postimages
@@ -102,18 +85,8 @@ payload:
   # ── Crisp（网页在线客服）──
   - +.crisp.chat
 
-  # ── Axeptio（Cookie 同意弹窗）──
-  - +.axept.io
-  - +.axeptio.tech
-
-  # ── Netlify（网页性能统计）──
-  - +.nsvcs.net
-
   # ── Shopify（网店平台）──
   - +.shopify.com
-
-  # ── Snap Kit（Snapchat 登录组件）──
-  - +.snapkit.com
 
   # ── Peraichi（日本建站平台）──
   - +.peraichi.com
@@ -142,14 +115,8 @@ payload:
   # ── Mapbox（地图）──
   - +.mapbox.com
 
-  # ── AppsFlyer（App 推广统计）──
-  - +.appsflyer.com
-
   # ── EMQX 云（消息推送）──
   - +.emqxsl.com
-
-  # ── Data Theorem（App 防护）──
-  - +.securetheorem.com
 
   # ── Frankfurter（汇率接口）──
   - +.frankfurter.dev

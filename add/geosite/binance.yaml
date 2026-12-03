@@ -14,4 +14,4 @@ payload:
   - o529943.ingest.sentry.io                   # 币安 App 的报错上报（另一个入口）
 
   # ── 专属风控 ──
-  - +.addfd325e6e3.cdn4.forter.com  # Forter 给币安的专属节点（带商户编号）
+  - +.forter.com                   # Forter 反欺诈（含给币安的专属节点 addfd325e6e3）；通用第三方服务（海外），目前只见 币安 调用

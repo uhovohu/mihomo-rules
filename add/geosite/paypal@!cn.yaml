@@ -5,3 +5,10 @@ payload:
   # ── 专属人机验证 ──
   - paypal-api.arkoselabs.com     # Arkose 给 PayPal 的专属接口（登录验证）
   - paypal-api.arkose.com.cn      # 同上（中国）
+
+  # ── PayPal App 用到的第三方服务（来自流量记录）──
+  - +.featureassets.org           # Statsig 备用接口域名；通用第三方服务（海外），目前只见 PayPal 调用
+  - +.prodregistryv2.org          # Statsig 备用接口域名；通用第三方服务（海外），目前只见 PayPal 调用
+  - +.securetheorem.com           # Data Theorem App 防护；通用第三方服务（海外），目前只见 PayPal 调用
+  - +.dyneti.com                  # Dyneti 银行卡风控；通用第三方服务（海外），目前只见 PayPal 调用
+  - +.datadome.co                 # DataDome 机器人检测；通用第三方服务（海外），目前只见 PayPal 调用

@@ -53,3 +53,6 @@ payload:
   - +.zephrondaquil.co
   - +.bgw.live
   - +.bgw.world
+
+  # ── Bitget 卡 ──
+  - +.marqeta.com                 # Marqeta 发卡服务商；通用第三方服务（海外），目前只见 Bitget 调用

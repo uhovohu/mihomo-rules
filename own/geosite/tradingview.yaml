@@ -1,3 +1,7 @@
 payload:
   - +.tradingview.com
   - o981304.ingest.sentry.io           # 崩溃上报
+
+  # ── TradingView 用到的第三方服务 ──
+  - +.checkout.com                # Checkout.com 支付、风控；通用第三方服务（海外），目前只见 TradingView 调用
+  - ingest.sentry.io              # Sentry 报错上报公共入口；通用第三方服务（海外），目前只见 TradingView 调用

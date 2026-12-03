@@ -27,3 +27,6 @@ payload:
   - +.findadiscord.com
   - +.mee6.xyz
   - o22381.ingest.us.sentry.io                                # 报错上报（另一个编号）
+
+  # ── Discord 用到的第三方服务 ──
+  - +.klipy.com                   # Klipy GIF 搜索；通用第三方服务（海外），目前只见 Discord 调用

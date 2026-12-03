@@ -226,3 +226,6 @@ payload:
   - +.river.go.jp          # 日本河川监控
   - +.claude.md
   - yegs.ye.gs             # 免费二级域名上的个人站
+
+  # ── Tabby（Mac 终端软件）──
+  - sentry.io                     # Sentry 主域；通用第三方服务（海外），目前只见 Tabby 调用
