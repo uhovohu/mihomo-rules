@@ -23,6 +23,10 @@ payload:
   # ── 抖音 ──
   - +.vc-brain-lq.ndcpp.com             # 抖音视频调度接口；拦掉让 App 不往常断流的节点分
 
+  # ── QQ 音乐 P2P（听歌时跟别家宽带用户互传，占上行；拦掉后退回腾讯服务器）──
+  - twns.p2ptun.qq.com                 # 打洞用的 STUN（UDP 3478）
+  - tp2p.kg.qq.com                     # P2P 调度接口
+
   # ── 京东 ──
   - +.jddebug.com                     # 京东调试与日志收集
   - speedv6.m.jd.com                  # 京东 IPv6 测速/调度
