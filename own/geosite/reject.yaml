@@ -21,7 +21,10 @@ payload:
   - +.route-stats.d.meituan.net          # 美团路由统计
 
   # ── 抖音 ──
-  - +.vc-brain-lq.ndcpp.com             # 抖音视频调度接口；拦掉让 App 不往常断流的节点分
+  - +.ndcpp.com                        # 字节边缘节点（视频调度、PCDN）；拦掉让 App 不往常断流的节点分，退回正规 CDN
+  - +.ndcpp.com.queniuuf.com           # 同上，七牛 CDN 上的别名
+  - +.ndcpp.com.bsgslb.com             # 同上，白山云上的别名
+  - +.ndcpp.com.w.kunluncan.com        # 同上，阿里云 CDN 上的别名
 
   # ── QQ 音乐 P2P（听歌时跟别家宽带用户互传，占上行；拦掉后退回腾讯服务器）──
   - twns.p2ptun.qq.com                 # 打洞用的 STUN（UDP 3478）
@@ -50,7 +53,7 @@ payload:
   - sealine.youku.com                 # 优酷视频调度/节点
 
   # ── 国内 DoH ──
-  - ctydoh.cn                         # 国内 DoH (DNS over HTTPS) 节点或追踪接口
+  - +.ctydoh.cn                       # 国内 DoH 节点或追踪接口；子域名是随机乱码，抖音在连
 
   # ── 海外校时服务器（美团 App 一打开就同时连这几个）──
   - ntp.nasa.gov                      # NASA 的 NTP 时间同步服务器
@@ -123,6 +126,22 @@ payload:
 
   # ── PCDN（续）──
   - +.smogflycloud.com
+
+  # ── PCDN（抖音在连）──
+  - +.jspcdn.cn                        # 杭州优云「极速 CDN」
+  - +.manlaxycloud.com                 # 北京漫星云
+  - +.fluxio.cn                        # 北京漫星云
+  - +.xinqiucc.com                     # 网心科技（星域云）
+  - +.kuiniuca.com                     # 网心科技
+  - +.comfylink.com                    # 网心科技
+  - +.tianwenca.com                    # 江西「节点之家 CDN」的数据上报
+
+  # ── 疑似 PCDN（抖音在连，查不实；试拦，影响播放就撤回）──
+  - +.qrstuvwxyzab.com                 # 数字开头的乱码子域名
+  - +.yingt.fun                        # 上海莹田科技，子域名按动植物名轮换
+  - +.qiezibenpao.com                  # cf-gl 调度接口
+  - +.jomoxc.com                       # 百度「xcdn 产品服务」
+  - +.hanhuish.cn                      # 上海汉汇网络科技
 
   # ── MuMu 模拟器发出的乱码域名 ──
   - bbbbbbbbbbbbbbbbbb

@@ -132,20 +132,15 @@ payload:
   - +.pkoplink.com    # 270子域
   - +.ydycdn.com    # 133子域
   - +.cjjd14.com    # 80子域
-  - +.qrstuvwxyzab.com    # 60子域
   - +.qtaeixd.com    # 58子域
-  - +.ctydoh.cn    # 37子域
   - +.dahhxxttxs.com    # 33子域
   - +.z1cdn.com    # 18子域
   - +.sjxydc.com
   - +.yslidc.com
-  - +.jspcdn.cn
-  - +.qiezibenpao.com
   - +.wmzfylgdsz.com                       # 子域名随机，抖音在用
   - +.dizgslb.com
   - +.wuchuyun.net
   - +.hnzkclouds.com
-  - +.comfylink.com
   - +.jikeiot.cloud
   - +.ugsdk.cn
 
@@ -155,24 +150,17 @@ payload:
   - +.vodzj-p3-dk.unigslb.cn
   - +.douyinvod.com.z.glb4.com
   - +.douyinvod.com.a.bdydns.com
-  - +.kuiniuca.com
 
   # ── 抖音：第三方CDN/GSLB(被抖音调度使用) ──
   - +.bsgslb.cn    # 白山云
   - +.qnqcdn.net    # 七牛
   - +.ksyungslb.com    # 金山云GSLB
 
-  # ── 抖音调用的第三方服务 ──
-  - +.yingt.fun                           # 上海莹田科技，子域名按动植物名轮换（orzonera、coelacanth 等）；通用第三方服务（国内），目前只见抖音调用
-
   # ── 字节在别家 CDN 上的别名 ──
   - +.douyinvod.com.yangyi19.com
   - +.douyinvod.com.uyuncdn.com
   - +.douyinvod.com.ctlcdn.cn              # 天翼云 CDN
   - +.douyinpic.com.queniuuf.com
-  - +.ndcpp.com.queniuuf.com
-  - +.ndcpp.com.bsgslb.com
-  - +.ndcpp.com.w.kunluncan.com            # 阿里云 CDN
   - +.volces.com.queniusz.com
   - +.douyinvod.com.*.queniubg.com         # 中间一段是随机编码
   - +.bytecdn.com.*.queniubg.com           # 中间一段是随机编码
