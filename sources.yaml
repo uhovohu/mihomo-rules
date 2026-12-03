@@ -13,6 +13,7 @@ geosite:
   # ── 一、拦截 ──
   icloudprivaterelay: {}
   reject: {own: true, check: false}
+  pcdn: {own: true, check: false}
   awavenue: {url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs"}
   ads-misc: {own: true, check: false}
   category-httpdns-cn: {}
