@@ -2,6 +2,7 @@
 payload:
   # ── 抖音视频调度、边缘节点（ndcpp）──
   - +.ndcpp.com                        # 字节边缘节点（视频调度、PCDN）
+  - vc-gate.ndcpp.com                 # 字节边缘节点的对端分配接口（/sdk/get_peer）
   - +.ndcpp.com.queniuuf.com           # 同上，七牛 CDN 上的别名
   - +.ndcpp.com.bsgslb.com             # 同上，白山云上的别名
   - +.ndcpp.com.w.kunluncan.com        # 同上，阿里云 CDN 上的别名
