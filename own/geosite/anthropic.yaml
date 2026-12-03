@@ -18,6 +18,8 @@ payload:
   - +.intercom.io              # 在线客服
   - +.intercomcdn.com
   - +.intercomassets.com       # Intercom 静态资源
+  - +.siftscience.com          # Sift 风控；通用第三方服务（海外），目前只见 Claude 调用
+  - +.sift.com                 # Sift 风控；通用第三方服务（海外），目前只见 Claude 调用
 
   # ── 认证与内容 ──
   - +.anthropic.auth0.com      # OAuth 登录认证
@@ -26,6 +28,7 @@ payload:
   # ── 监控和数据上报 ──
   - +.browser-intake-us5-datadoghq.com
   - +.logs.us5.datadoghq.com
+  - +.datadog.pool.ntp.org     # Datadog SDK 的时间同步；通用第三方服务（海外），目前只见 Claude 调用
 
   # ── KYC认证 ──
   #- +.maps.googleapis.com	     # Google 地图与位置解析

@@ -30,8 +30,6 @@ payload:
   - +.cardinalcommerce.com  # Cardinal 3DS 银行验证页
 
   # ── 风控 / 反欺诈 ──
-  - +.siftscience.com       # Sift 风控
-  - +.sift.com              # Sift 风控
   - +.online-metrix.net     # ThreatMetrix 设备指纹
   - +.forter.com            # Forter 反欺诈
   - +.riskified.com         # Riskified 反欺诈
