@@ -6,6 +6,7 @@ payload:
   - +.ndcpp.com.queniuuf.com           # 同上，七牛 CDN 上的别名
   - +.ndcpp.com.bsgslb.com             # 同上，白山云上的别名
   - +.ndcpp.com.w.kunluncan.com        # 同上，阿里云 CDN 上的别名
+  - +.ndcppx.com                       # 抖音视界备案，网站名「抖音网络调度」
 
   # ── QQ 音乐 P2P（听歌时跟别家宽带用户互传，占上行）──
   - twns.p2ptun.qq.com                 # 打洞用的 STUN（UDP 3478）
