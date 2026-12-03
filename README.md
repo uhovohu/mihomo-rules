@@ -56,6 +56,7 @@ rule-providers:
 | 名称 | 说明 | 来源 |
 |---|---|---|
 | icloudprivaterelay | iCloud 专用代理（Private Relay）入口 | 上游 |
+| pcdn | PCDN 和 P2P 传输：抖音边缘节点、QQ 音乐 P2P，以及网心、漫星云等 PCDN 服务商 | 本仓库 |
 | reject | 其他拦截项：国内 App 的日志上报和遥测（美团、京东、字节等）、交易所推送、国内 DoH、个别 STUN 和 NTP | 本仓库 |
 | awavenue | 秋风广告规则（AWAvenue），以国内 App 广告为主 | 外部（TG-Twilight/AWAvenue-Ads-Rule） |
 | ads-misc | 其他广告追踪、营销追踪、广告投放和受众数据、国内广告 SDK、统计上报、反广告拦截脚本，如 DoubleClick、AppsFlyer、Marketo、穿山甲、Amplitude | 本仓库 |
@@ -179,7 +180,7 @@ rule-providers:
 | saas@!cn | 海外通用第三方服务：多个 App 共用的 SDK、SaaS 接口，如 Sentry 公共入口、RevenueCat、OneTrust、Branch、jsDelivr | 本仓库 |
 | adobe@cn | Adobe 国内部分 | 上游 |
 | tesla@cn | Tesla 国内部分 | 上游 |
-| bytedance@cn | 字节跳动国内部分：抖音、头条、西瓜、飞书、火山引擎等，含抖音 PCDN | 上游 − bytedance@!cn |
+| bytedance@cn | 字节跳动国内部分：抖音、头条、西瓜、飞书、火山引擎等 | 上游 − bytedance@!cn |
 | disney@cn | Disney 国内部分 | 上游 |
 | steam@cn | Steam 国内部分 | 上游 |
 | taptap@cn | TapTap 国内部分 | 上游 − taptap@!cn |
