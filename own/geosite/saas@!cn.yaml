@@ -159,3 +159,13 @@ payload:
 
   # ── Pusher（网页实时推送）──
   - +.pusher.com
+
+  # ── Shopify 商店插件 ──
+  - +.klaviyo.com          # Klaviyo 营销邮件、弹窗
+  - +.okendo.io            # Okendo 商品评价
+  - +.shgcdn.com           # Shogun 店铺页面图片
+  - +.uppromote.com        # UpPromote 联盟推广
+  - +.nitropay.com         # NitroPay 广告变现
+
+  # ── Esri 地图 ──
+  - +.arcgisonline.com     # ArcGIS 地图底图

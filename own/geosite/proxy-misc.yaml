@@ -154,6 +154,9 @@ payload:
 
   # ── NuPhy 键盘驱动 ──
   - +.nuphyio.com
+  - +.nuphy.io             # NuPhy 官网
+  - +.nuphy.com
+  - nuphy-store.myshopify.com   # NuPhy 官方商店
 
   # ── AirDroid ──
   - +.airdroid.com
@@ -195,3 +198,31 @@ payload:
 
   # ── Nektony（Mac 工具软件）──
   - +.nektony.com
+
+  # ── 影视站（盗版片源，从论坛帖子点开）──
+  - +.libvio.host
+  - +.libvio.pw
+  - +.libvio.fun
+  - +.libvio.to
+  - +.libviohd.com
+  - +.libviobd.com
+  - +.libfabu.com          # libvio 发布页
+  - +.libviofabu.com
+  - +.zhuiju.me
+  - +.kankanya.me
+  - +.dytt-tupian.com      # 电影天堂图片
+  - tv.qingyue.de
+  - +.doubanic.com         # 影视站用的豆瓣海报镜像
+  - +.slcache.com          # 影视站图片
+
+  # ── Paolu Emby 影音服 ──
+  - +.paoluma.de
+  - cdn.qdz1.top
+
+  # ── 零散海外网站（三）──
+  - +.device.report        # 电子产品说明书、认证资料站
+  - +.osirisai.live        # OSIRIS 实时情报地图
+  - +.usgs.gov             # 美国地质调查局（地震信息）
+  - +.river.go.jp          # 日本河川监控
+  - +.claude.md
+  - yegs.ye.gs             # 免费二级域名上的个人站

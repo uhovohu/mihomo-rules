@@ -146,3 +146,24 @@ payload:
   # ── 广告监测 ──
   - +.qchannel01.cn                        # QuestMobile 广告监测回传
   - +.in-neo.cn                            # 尼洱市场研究，广告 / 媒介测量
+
+  # ── 成人站广告网络 ──
+  - +.magsrv.com                           # ExoClick 广告
+  - +.tsyndicate.com                       # TrafficStars 广告
+  - +.tybacogytygogi.com                   # 以下为成人站广告跳转、追踪的乱码域名
+  - +.juneworewyjyna.com
+  - +.gasipedibexide.com
+  - +.greentrafsa.com
+  - +.marzaent.com
+  - +.mayzaent.com
+  - +.mnaspm.com
+  - +.eizzih.com
+  - +.chapturist.com
+  - +.pxltag.com
+  - +.uuidksinc.net
+  - +.rallytrck.website
+  - +.surmonepersence.com
+  - +.cocoleemoon.com
+  - +.xxxjmp.com
+  - +.es344.com
+  - +.thedd.online
