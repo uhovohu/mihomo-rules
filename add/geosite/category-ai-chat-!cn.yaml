@@ -9,6 +9,7 @@ payload:
   - +.catrouter.io          # CatRouter 开发者 API 平台
   - +.cat-infra.com         # CatRouter 接口（cpa2 / bus）
   - +.catrouter-api.com     # CatRouter 接口
+  - +.deeprelay.ai          # DeepRelay，DeepSeek API 中转
 
   # ── Augment Code ──
   - +.augmentcode.com       # Augment Code 编程助手
