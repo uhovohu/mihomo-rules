@@ -146,6 +146,7 @@ payload:
   # ── 广告监测 ──
   - +.qchannel01.cn                        # QuestMobile 广告监测回传
   - +.in-neo.cn                            # 尼洱市场研究，广告 / 媒介测量
+  - +.datahubtrack.com                     # RTBAsia 广告监测
 
   # ── 成人站广告网络 ──
   - +.magsrv.com                           # ExoClick 广告
