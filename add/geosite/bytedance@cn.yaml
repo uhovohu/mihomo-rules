@@ -144,6 +144,8 @@ payload:
   - +.douyinvod.com.uyuncdn.com
   - +.douyinvod.com.ctlcdn.cn              # 天翼云 CDN
   - +.douyinpic.com.queniuuf.com
+  - +.douyinvod.com.queniuuf.com           # 七牛 CDN
+  - +.amemv.com.ctlcdn.cn                  # 天翼云 CDN
   - +.volces.com.queniusz.com
   - +.douyinvod.com.*.queniubg.com         # 中间一段是随机编码
   - +.bytecdn.com.*.queniubg.com           # 中间一段是随机编码

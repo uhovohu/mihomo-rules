@@ -3,6 +3,12 @@ payload:
   - +.abchina.com.cn
   - +.bankabc.com
 
+  # ── 中国工商银行 ──
+  - +.icbc.com.cn
+
+  # ── 中国民生银行 ──
+  - +.cmbc.cn
+
   # ── 招商银行 ──
   - +.cmbchina.com
   - +.cmbimg.com
