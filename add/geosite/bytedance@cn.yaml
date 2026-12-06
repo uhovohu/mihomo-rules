@@ -144,6 +144,10 @@ payload:
   - +.douyinvod.com.uyuncdn.com
   - +.douyinvod.com.ctlcdn.cn              # 天翼云 CDN
   - +.douyinpic.com.queniuuf.com
+  - +.ndcpp.com.queniuuf.com               # 七牛 CDN 上的字节边缘节点资源
+  - +.ndcpp.com.bsgslb.com                 # 白山云
+  - +.ndcpp.com.w.kunluncan.com            # 阿里云 CDN
+  - +.ndcpp.com.*.w.cdngslb.com            # 阿里云 CDN，中间一段是随机编码
   - +.douyinvod.com.queniuuf.com           # 七牛 CDN
   - +.amemv.com.ctlcdn.cn                  # 天翼云 CDN
   - +.volces.com.queniusz.com
