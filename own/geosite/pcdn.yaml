@@ -1,12 +1,15 @@
 # PCDN、P2P：借用户设备互传流量的节点和调度接口
 payload:
-  # ── 抖音视频调度、边缘节点（ndcpp）──
-  - +.ndcpp.com                        # 字节边缘节点（视频调度、PCDN）
-  - vc-gate.ndcpp.com                 # 字节边缘节点的对端分配接口（/sdk/get_peer）
-  - +.ndcpp.com.queniuuf.com           # 同上，七牛 CDN 上的别名
-  - +.ndcpp.com.bsgslb.com             # 同上，白山云上的别名
-  - +.ndcpp.com.w.kunluncan.com        # 同上，阿里云 CDN 上的别名
-  - +.ndcpp.com.*.w.cdngslb.com        # 同上，阿里云 CDN 上的别名，中间一段是随机编码
+  # ── 抖音 P2P 调度（ndcpp）──
+  - vc-brain.ndcpp.com                 # 字节边缘节点的 P2P 调度
+  - vc-brain-lq.ndcpp.com
+  - vc-brain-hl.ndcpp.com
+  - vc-brain-http.ndcpp.com
+  - +.vc-brain-http.ndcpp.com.bytedns3.com   # 同上，字节自己的别名
+  - +.vc-brain-http.ndcpp.com.*.w.cdngslb.com  # 同上，阿里云 CDN 上的别名，中间一段是随机编码
+  - vc-gate.ndcpp.com                  # 对端分配接口（/sdk/get_peer）
+  - +.vc-gate.ndcpp.com.bytedns1.com   # 同上，字节自己的别名
+  - vc-mirror.ndcpp.com                # 打洞服务器（UDP 3478）
   - +.ndcppx.com                       # 抖音视界备案，网站名「抖音网络调度」
 
   # ── QQ 音乐 P2P（听歌时跟别家宽带用户互传，占上行）──
