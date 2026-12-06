@@ -154,6 +154,7 @@ payload:
   - l2-toutiao-ipv6-ml.gslb.ksyuncdn.com   # 金山云 CDN 上的今日头条
   - +.oceanplayable.com                    # 巨量引擎试玩广告素材
   - +.douyinvod.com.*.c.cdnhwc1.com        # 华为云 CDN，中间一段是随机编码
+  - +.wmzfylgdsz.com                       # 抖音视频片源（PCDN 节点，8889 端口）
 
   # ── 抖音小游戏（个人开发者）；目前只见抖音调用 ──
   - +.cjs001.com

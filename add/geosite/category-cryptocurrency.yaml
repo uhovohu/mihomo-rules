@@ -23,6 +23,7 @@ payload:
   # ── CoinGlass App ──
   - +.cg-mapi.com                  # CoinGlass App 接口
   - +.coinglasscdn.com             # CoinGlass 静态资源
+  - +.coinglass.io                # CoinGlass App 实时推送
   - mpush-api.aliyun.com           # 阿里云推送注册接口；通用第三方服务（国内），目前只见 CoinGlass 调用
 
   # ── CoinGlass 网页 ──
