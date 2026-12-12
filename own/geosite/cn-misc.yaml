@@ -134,8 +134,11 @@ payload:
   # ── 生活缴费（邦道科技）──
   - +.bangdao-tech.com
 
-  # ── DYYY（抖音插件）的视频解析接口；服务器在香港，直连能通 ──
-  - +.qsy.ink
+  # ── 抖音插件的接口；服务器在海外，插件类一律直连 ──
+  - +.qsy.ink              # DYYY 视频解析（香港）
+  - +.xxdou.icu            # 香港 154.37.220.253，App 也直接按 IP 连，IP 在 geoip/cn-misc
+  - hjj-helper-notice.netlify.app
+  - +.petdex.dev           # 同一时段抖音连的资源站
 
   # ── NextTrace 路由追踪（查 IP 归属地）；服务器在美国，直连能通 ──
   - +.nxtrace.org
