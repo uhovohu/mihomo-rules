@@ -37,6 +37,21 @@ payload:
   - +.clash.md             # Clash for Apple 客户端官网
   - +.nssurge.com          # Surge 官网
   - +.clashmi.app          # Clash Mi 客户端（含它的加密 DNS）
+  # Clash Meta 类 App（com.novexura.clashmeta）的后台轮换域名，一次连几十个
+  - +.cluxgate.com
+  - +.drixgate.com
+  - +.druvlink.com
+  - +.grevlink.com
+  - +.kruvgate.com
+  - +.kruxnode.com
+  - +.norxgate.com
+  - +.pelirajuw.com
+  - +.praxgate.com
+  - +.rimuceyus.com
+  - +.rubujafak.com
+  - +.volxnet.com
+  - +.wufehorag.com
+  - +.zelvnet.com
 
   # ── 博客 ──
   - +.wildprobe.com        # 野生网管 网络博客
@@ -279,3 +294,12 @@ payload:
   - +.river.go.jp          # 日本河川监控
   - +.claude.md
   - yegs.ye.gs             # 免费二级域名上的个人站
+
+  # ── 抖音插件的接口（服务器在香港、新加坡）──
+  - +.xxdou.icu            # 香港 154.37.220.253，App 也直接按 IP 连，IP 在 geoip/proxy-misc
+  - hjj-helper-notice.netlify.app
+  - +.petdex.dev           # 同一时段抖音连的资源站
+
+  # ── PikPak 网盘 ──
+  - +.mypikpak.com
+  - +.pikpak.io
