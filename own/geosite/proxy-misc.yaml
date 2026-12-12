@@ -116,6 +116,17 @@ payload:
   # ── Mac 软件站 ──
   - +.macked.app
   - +.macked.site
+  - +.macupdate.com
+  - +.appstorrent.ru
+  - +.kkmac.com
+  - +.mac-gm.com           # 国内站，服务器在香港
+  - +.twmac.cc
+  - +.maccy.app            # Maccy 剪贴板
+  - +.clipy-app.com        # Clipy 剪贴板
+  - +.hammerspoon.org
+  - +.mac-stats.com        # Stats 状态栏监控
+  - +.statspace.app
+  - +.macstories.net       # Mac 资讯
 
   # ── 遥控搭子（蓝牙遥控器做语音输入键）──
   - +.zfdang.com
@@ -179,7 +190,7 @@ payload:
   # ── AirDroid ──
   - +.airdroid.com
 
-  # ── 字体下载站 ──
+  # ── 字体站（下载站、字库厂商）──
   - +.fontge.com
   - +.mostfont.com
   - +.fontpark.net
@@ -194,6 +205,30 @@ payload:
   - +.0font.com
   - +.cnprint.org
   - +.zmthome.com
+  - +.moxiangfont.com      # 墨香字体（国内站，服务器在香港）
+  - +.myfonts.com
+  - +.monotype.com
+  - +.monotype.com.hk
+  - hiragino.screen.co.jp  # 冬青黑体（SCREEN）
+  - +.screen-hiragino.jp
+  - +.dynacw.com.tw        # 华康字体
+  - +.dynacw.com.hk
+  - +.commercialtype.com
+  - +.typography.com
+  - +.typotheque.com
+  - +.dutchtypelibrary.nl
+  - +.emigre.com
+  - +.orangeitalic.com
+  - +.letterror.com
+  - +.klingspor-museum.de
+  - +.velvetyne.fr
+  - +.rsms.me              # Inter 字体
+  - +.idfont.jp
+  - +.freejapanesefont.com
+  - +.jiyu-kobo.co.jp      # 字游工房
+  - +.takwolf.com          # 方舟像素字体
+  - +.sandollcloud.com     # Sandoll（韩文字体）
+  - +.cns11643.gov.tw      # 全字库
 
   # ── 网盘搜索、软件下载 ──
   - +.pansou.app
