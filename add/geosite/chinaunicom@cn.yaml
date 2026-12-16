@@ -1,3 +1,6 @@
 payload:
   # ── 中国联通（原 fakeipfilter，上游没有的） ──
   - +.opencloud.wostore.cn
+
+  # ── 联通商城 ──
+  - +.10010.cn

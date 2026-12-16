@@ -166,3 +166,61 @@ payload:
   # ── 抖音视频 CDN ──
   - +.douyincdn.com
   - +.aigccdn.com
+
+  # ── 字节在别家 CDN 上的别名（续，按商家整类收） ──
+  - +.douyinpic.com.w.kunluncan.com
+  - +.douyinpic.com.w.alikunlun.com
+  - +.snssdk.com.w.kunluncan.com
+  - +.douyincdn.com.w.alikunlun.net
+  - +.bytedance.com.w.cdngslb.com
+  - +.douyinpic.com.w.cdngslb.com
+  - +.zijieapi.com.w.cdngslb.com
+  - +.ctobsnssdk.com.w.cdngslb.com
+  - +.volces.com.w.cdngslb.com
+  - +.douyincdn.com.a.bcelive.com
+  - +.douyincdn.com.a.bdydns.com
+  - +.douyincdn.com.wsdvs.com
+  - +.douyinvod.com.cdn.chinamobile.com
+  - +.douyinvod.com.b.cdn.chinamobile.com
+  - +.douyincdn.com.cdn.chinamobile.com
+  - hcdnl.pulldouyincmccv6.d.live.cdn.chinamobile.com
+  - +.douyinvod.com.c.cdnhwc1.com
+  - +.douyinpic.com.*.c.cdnhwc1.com
+  - +.douyincdn.com.*.c.cdnhwc1.com
+  - +.douyincdn.com.c.cdnhwc3.com
+  - +.douyinliving.com.*.cdnhwcoem01.com
+  - +.douyincdn.com.qlivecdn.com
+  - +.douyincdn.com.sched.l8-dk.tdnsv5.com
+  - +.douyincdn.com.sched.webrtc.tdnsv5.com
+  - +.douyinpic.com.cdn.dnsv1.com.cn
+  - d2-toutiao-ipv6-ml.gslb.ksyuncdn.com
+  - k5-toutiao-ipv6-ml.gslb.ksyuncdn.com
+  - k2-tt-ml.gslb.ksyuncdn.com
+  - k2-dy-ml.gslb.ksyuncdn.com
+  - +.douyincdn.com.hdlvcloud.ks-cdn.com
+  - +.douyinvod.com.scc.b2clouds.com
+  - +.douyinpic.com.bsgslb.com
+  - uz91.v.bsgslb.com
+  - uz91a.v.bsgslb.com
+  - zttvc3-sf.v.bsgslb.com
+  - +.douyinpic.com.ctlcdn.cn
+  - +.ctobsnssdk.com.queniuum.com
+  - +.ctobsnssdk.com.queniurc.com
+  - +.snssdk.com.queniukw.com
+  - +.snssdk.com.xi.zwtianshangm.com
+  - +.zijieapi.com.queniusz.com
+  - +.byteurl.cn.queniusz.com
+  - +.oceanplayable.com.queniuso.com
+  - +.downzy-p3-dk.unigslb.cn
+  - +.lego8-dk.tdnslive1.cn
+
+  # ── 其他字节产品（续） ──
+  - +.bytedancevod.com
+  - +.retouchpics.com
+  - +.bdgp.cc
+  - +.ugurl.cn
+
+  # ── 抖音小游戏：深圳全民互动；引力引擎是它用的统计 ──
+  - +.77hd.com
+  - +.qmhd87.com
+  - +.gravity-engine.com

@@ -6,3 +6,6 @@ payload:
 
   # ── 沃通（WoTrus）──
   - +.crlocsp.cn
+
+  # ── 上海 CA ──
+  - +.sheca.com

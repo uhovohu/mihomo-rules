@@ -63,3 +63,6 @@ payload:
   - +.socure.com            # Socure
   - +.socure.io             # Socure
   - +.sumsub.com            # Sumsub
+
+  # ── Persona 的报错上报（带专属编号） ──
+  - o175220.ingest.sentry.io

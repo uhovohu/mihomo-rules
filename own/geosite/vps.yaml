@@ -55,3 +55,22 @@ payload:
   - +.plesk.com            # Plesk 建站面板
   - +.nexkr.sh             # NexKr（韩国家宽 VPS）
   - +.ibsgss.uk            # TcpQuality 线路测速
+
+  # ── VPS 商家（续二） ──
+  - +.nnc.sh
+  - +.zorocloud.com
+  - +.buzz.dev
+  - +.guards.re
+  - +.lowendspirit.com
+
+  # ── IP、域名注册机构和查询 ──
+  - +.iana.org
+  - +.apnic.net
+  - +.arin.net
+  - +.ripe.net
+  - +.peering.tw
+  - +.example.com
+  - +.example.org
+  - eu.org
+  - +.nic.ua
+  - +.miqingju.com

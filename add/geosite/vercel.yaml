@@ -4,3 +4,6 @@ payload:
 
   # ── Grep 代码搜索（Vercel 收购） ──
   - +.grep.app
+
+  # ── Vercel 文件存储 ──
+  - +.vercel-storage.com

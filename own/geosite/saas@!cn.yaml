@@ -143,3 +143,70 @@ payload:
 
   # ── Clerk（登录，头像图片）──
   - img.clerk.com          # T3 Code、DeepRelay 在用
+
+  # ── RevenueCat 备用服务器 ──
+  - +.8-lives-cat.io
+
+  # ── 营销邮件服务（续） ──
+  - +.pstmrk.it
+  - +.braze-images.com
+  - +.vialoops.com
+  - +.stripocdn.email
+  - +.customer.io
+  - +.chimpstatic.com
+
+  # ── 网页隐私同意弹窗 ──
+  - +.transcend.io
+  - +.axept.io
+  - +.axeptio.tech
+  - +.privacy-mgmt.com
+  - +.privacy-center.org
+  - +.gatekeeperconsent.com
+  - +.clickiocmp.com
+
+  # ── 网页在线客服（续） ──
+  - +.helpscout.net
+  - +.qualified.com
+  - +.o11.tech
+  - +.salesmartly.com
+  - +.bowerdesk.com
+
+  # ── 网页视频播放 ──
+  - +.jwplayer.com
+  - +.jwplatform.com
+  - +.litix.io
+  - +.zencdn.net
+  - +.datazoom.io
+
+  # ── Bunny CDN ──
+  - +.bunny.net
+  - +.b-cdn.net
+  - +.mediadelivery.net
+
+  # ── 网站图片、文件 ──
+  - +.shopifycdn.com
+  - +.datocms-assets.com
+  - +.githack.com
+  - +.ghbtns.com
+
+  # ── 登录、后端服务 ──
+  - +.auth0.com
+  - +.supabase.co
+  - +.privy.io
+  - +.back4app.com
+  - +.algolia.net
+  - +.axiom.co
+  - +.stspg-customer.com
+  - +.datadoghq-browser-agent.com
+  - +.profitwell.com
+
+  # ── 公共接口：天气、汇率、图标 ──
+  - +.open-meteo.com
+  - +.er-api.com
+  - +.frankfurter.app
+  - +.corsproxy.io
+  - +.favicone.com
+  - +.flagcdn.com
+
+  # ── 短链接 ──
+  - +.tinyurl.com

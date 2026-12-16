@@ -33,3 +33,15 @@ payload:
 
   # ── 京东金融 ──
   - +.jdjygold.com
+
+  # ── 京东在别家 CDN 上的别名 ──
+  - sz-360buyimg.volcgtm.com
+  - +.360buyimg.com.volcgslb.com
+  - +.360buyimg.com.*.cdnhwchcg02.com
+
+  # ── 京东登录时同步的关联站点 ──
+  - verifytoken.jddaojia.shop
+  - verifytoken.unlimithealth.com
+  - sso.five-star.cn
+  - sso.jdp.com.cn
+  - sso.sqqmtj.com

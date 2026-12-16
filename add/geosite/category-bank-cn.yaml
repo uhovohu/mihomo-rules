@@ -19,3 +19,16 @@ payload:
 
   # ── 郑州银行 ──
   - +.zzbank.cn
+
+  # ── 中信银行 ──
+  - +.ecitic.com
+  - +.citicbank.cn
+  - +.citicbank.com
+  - +.tech.citic
+  - +.cfhc.citic
+  - +.citicbank.citic
+
+  # ── 广发、银联在网宿 CDN 上的别名 ──
+  - +.95508.com.cdn20.com
+  - +.unionpay.com.bsclink.cn
+  - +.cup.com.cn.wscvip.cn

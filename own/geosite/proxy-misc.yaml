@@ -311,3 +311,198 @@ payload:
 
   # ── Kick 直播 ──
   - +.kick.com
+
+  # ── 卡网、账号商店 ──
+  - +.uu.delivery
+  - +.gmail6666.com
+  - +.xuyaoyanjiu.com
+  - +.xuyaoyanjiu.top
+  - +.likayi.com
+  - +.maitg.com
+  - +.888866.xyz
+  - +.whiteaishop.com
+  - +.kmdian.com
+  - +.xm003.com
+  - +.eo.mk
+  - +.kavip.com
+  - +.vpayfast.com
+  - +.lempay.com
+  - +.oushu.vip
+  - +.shuita.xyz
+
+  # ── 接码、临时邮箱 ──
+  - +.sms-man.com
+  - +.5sim.net
+  - +.hero-sms.com
+  - +.grizzlysms.com
+  - +.smsbower.app
+  - +.tempmail.lol
+
+  # ── eSIM 商店 ──
+  - +.esim.gg
+  - +.maiesim.top
+  - +.mesimgo.com
+  - +.esim.taipei
+
+  # ── 视频下载 ──
+  - +.dlpanda.com
+  - +.tubly.download
+  - +.emmmm.dev
+
+  # ── 图标、设计灵感 ──
+  - +.icon.museum
+  - +.recent.design
+  - +.dribbble.com
+  - +.eliasruiz.com
+  - +.emojipedia.org
+  - +.zobj.net
+  - +.emojitracker.com
+  - +.howbigismybrowser.com
+  - +.onemorethink.dev
+
+  # ── 字体站（续） ──
+  - +.momofont.com
+  - +.adcomputer.com.hk
+
+  # ── iOS 软件源、模拟器 ──
+  - +.getzeus.app
+  - +.altstore.io
+  - +.getutm.app
+  - +.ish.app
+  - +.aidoku.app
+  - +.taurine.app
+  - +.armsx2.net
+  - +.manicemu.site
+  - +.icube-emu.com
+  - +.geode-sdk.org
+  - +.pokemmo.com
+  - +.apolloreborn.app
+  - +.getrocketapp.io
+  - +.cercube.com
+  - +.omix4.one
+  - +.oatmealdome.me
+  - +.crystall1ne.dev
+  - +.untitledcharts.com
+  - +.mariocube.com
+
+  # ── 台湾网站 ──
+  - +.104.com.tw
+  - +.buy123.com.tw
+  - +.jkopay.com
+  - +.pxpay.com
+  - +.linebank.com.tw
+  - +.finlab.tw
+  - +.wantgoo.com
+  - +.stockfeel.com.tw
+  - +.pansci.asia
+  - +.citiesocial.com
+  - +.dcard.tw
+  - +.cht.com.tw
+  - +.chtapps.com
+  - +.hinet.net
+  - +.cna.com.tw
+  - +.edu.tw
+  - +.gov.tw
+  - +.gs1.com.tw
+  - +.exptech.dev
+  - +.cake.me
+  - +.cakeresume.com
+  - +.uploads.tw
+
+  # ── 金融 ──
+  - +.revolut.com
+  - +.etoro.com
+
+  # ── 科技媒体 ──
+  - +.techradar.com
+  - +.futurecdn.net
+  - +.futureplc.com
+  - +.futureplc.engineering
+  - +.vanilla.tools
+  - +.theverge.com
+  - +.concert.io
+  - +.viafoura.co
+  - +.viafoura.net
+  - +.zephr.com
+  - +.ycombinator.com
+  - +.trendshift.io
+
+  # ── 浏览器插件 ──
+  - +.adblockplus.org
+  - +.getadblock.com
+  - +.eyeo.com
+  - +.speeddial2.com
+  - +.hoothin.com
+  - +.v2core.com
+
+  # ── 搜索、浏览器、DNS ──
+  - +.duckduckgo.com
+  - +.brave.com
+  - +.quad9.net
+
+  # ── 社交、内容商店 ──
+  - +.pinterest.com
+  - +.pinimg.com
+  - +.vk.com
+  - +.userapi.com
+  - +.fxtwitter.com
+  - +.gumroad.com
+  - +.gum.co
+  - +.booth.pm
+  - +.scribd.com
+  - +.iherb.com
+
+  # ── 网盘、图床 ──
+  - +.mediafire.com
+  - +.lain.la
+  - +.img.pub
+
+  # ── 桌面、手机软件官网 ──
+  - +.sayall.app
+  - +.monitorcontrol.app
+  - +.ferryremote.com
+  - +.platerelay.app
+  - +.argustask.com
+  - +.duoplus.net
+  - +.data4.net
+  - +.sftcdn.net
+  - +.avcdn.net
+
+  # ── Claude 连接器目录里各家的图标 ──
+  - +.ringcentral.com
+  - +.pga.com
+  - +.metricool.com
+  - +.myclickfunnels.com
+  - +.padlet.net
+  - +.filevineapp.com
+  - +.pennylane.com
+  - +.pilot.com
+  - +.subtotal.com
+  - +.zohostratus.com
+  - +.vidiq.com
+  - +.buffer.com
+
+  # ── giffgaff 营销邮件图片 ──
+  - giffgaffltd-mid-prod2-res.adobe-campaign.com
+
+  # ── 博客、资源站 ──
+  - +.masuit.com
+  - +.masuit.net
+  - +.ldqk.xyz
+  - +.haibode.com
+  - +.v2fy.com
+  - +.apphot.cc
+  - +.ct106.com
+  - +.ariadne.space
+  - +.mxkeey.com
+  - +.roughworks.ca
+  - +.jonesand.ai
+  - +.ourzhishi.top
+
+  # ── 零散海外网站（四） ──
+  - +.ababtools.com
+  - +.twaliray.com
+  - +.mimicland.click
+  - +.pointerpointer.com
+  - +.mefun.org
+  - +.toss.im

@@ -156,3 +156,239 @@ payload:
 
   # ── Mac 软件站（国内）──
   - +.foxmac.com
+
+  # ── 政府、学校网站 ──
+  - +.gov.cn
+  - +.edu.cn
+  - +.nontax.com.cn
+  - +.chnctdid.cn
+
+  # ── 唯品会（续） ──
+  - +.appvipshop.com
+  - +.vipshop.com
+  - +.vpal.com
+
+  # ── 滴滴 ──
+  - +.udache.com
+  - +.didi.cn
+  - +.diditaxi.com.cn
+  - +.didistatic.com
+  - +.xiaojukeji.com
+
+  # ── 哈啰 ──
+  - +.hellobike.com
+  - +.51downapp.cn
+
+  # ── 融云（即时通讯） ──
+  - +.rong-edge.com
+
+  # ── 一加、ColorOS ──
+  - +.oneplus.com
+  - +.oneplus.cn
+  - +.oneplus.net
+  - +.coloros.com
+
+  # ── 搜款网 ──
+  - +.vvic.com
+
+  # ── 企迈（餐饮点单小程序） ──
+  - +.qmai.cn
+
+  # ── 打单软件（拼多多商家用） ──
+  - +.smart3f.com
+  - +.cxb123.com
+
+  # ── 在线客服：智齿、美洽 ──
+  - +.sobot.com
+  - +.meiqia.com
+  - +.meiqiacloud.com
+
+  # ── 360 ──
+  - +.so.com
+  - +.qhimg.com
+  - +.qhimgs1.com
+  - +.qhres2.com
+  - +.baomitu.com
+
+  # ── 微博 ──
+  - +.weibo.com
+  - +.sinaimg.cn
+  - +.t.cn
+
+  # ── 36 氪 ──
+  - +.36kr.com
+  - +.36krcdn.com
+  - +.36dianping.com
+  - +.opstatistics.cn
+
+  # ── 新闻、资讯 ──
+  - +.ifeng.com
+  - +.ifengimg.com
+  - +.sohu.com
+  - +.itc.cn
+  - +.ithome.com
+  - +.sspai.com
+  - +.people.com.cn
+  - +.secrss.com
+  - +.china.com
+  - +.dahe.cn
+  - +.chinastarmarket.cn
+  - +.bendibao.com.cn
+
+  # ── 影音、漫画 ──
+  - +.iqiyipic.com
+  - +.douyu.com
+  - +.kuaikanmanhua.com
+  - +.senmuse.com
+
+  # ── 影视站资源（从影视站点开） ──
+  - +.lkkwip.cn
+
+  # ── 论坛 ──
+  - +.52pojie.cn
+  - +.chiphell.com
+  - +.chongbuluo.com
+  - +.watcha.cn
+
+  # ── 字体站（国内，续） ──
+  - +.ziku.net.cn
+  - +.ztxz.org.cn
+  - +.ztxz.cc
+  - +.zku.net
+  - +.hellofont.cn
+  - +.etrump.net
+  - +.17font.com
+  - +.fontke.com
+  - +.zitijia.com
+  - +.izihun.com
+  - +.foundertype.com
+  - +.51ifonts.com
+  - +.ifonts.com
+  - +.fontgoods.com
+  - +.fonts.net.cn
+  - +.qiuziti.com
+  - +.font.cn
+  - +.zitixiazai.cn
+  - +.aitesu.com
+  - +.makefont.com
+  - +.likefont.com
+  - +.mianfeiziti.com
+  - +.zitiziyuan.com
+  - +.haoduoziti.com
+  - +.miao3.cn
+  - +.wenyue.cn
+  - +.fontx.cn
+  - +.zhaozi.cn
+  - +.webfont.com
+  - +.100font.com
+  - +.xiazaiziti.com.cn
+  - +.tsanger.cn
+  - +.md51.cn
+  - +.doany.cn
+  - +.dynacw.com.cn
+
+  # ── 设计素材站 ──
+  - +.zcool.cn
+  - +.uisdc.com
+  - +.chinaz.com
+  - +.chinaz.net
+  - +.mobanwang.com
+  - +.ypppt.com
+  - +.ibaotu.com
+  - +.aigei.com
+  - +.xdsucai.cn
+  - +.psdee.com
+  - +.lianty.cn
+
+  # ── 软件下载站 ──
+  - +.ddooo.com
+  - +.downxia.com
+  - +.btii.cn
+  - +.v78q.com
+  - +.jb51.net
+  - +.jbzj.com
+
+  # ── Mac 软件站（国内，续） ──
+  - +.macwk.cn
+  - +.lizhi.shop
+  - +.paipay.net
+  - +.bjango.com
+
+  # ── ATK、VXE 键鼠驱动 ──
+  - +.atkgear.com
+  - +.atk.pro
+  - +.vxe.com
+
+  # ── 公共图床（国内） ──
+  - +.boltp.com
+  - +.imgs.ovh
+  - +.cdn1.vip
+  - +.bmp.ovh
+  - +.png.pub
+  - +.ogmua.cn
+  - +.afdiancdn.com
+
+  # ── 公共前端资源 CDN ──
+  - +.zstatic.net
+  - +.jsdmirror.com
+  - jsd.onmicrosoft.cn
+  - +.iocdn.cc
+
+  # ── 验证码、网站防护 ──
+  - +.dingxiang-inc.com
+  - +.chaitin.cn
+  - +.yunaq.com
+
+  # ── App 内嵌的第三方服务 ──
+  - +.hpplay.cn
+  - +.meishesdk.com
+  - +.dianhua.cn
+  - +.sensorsdata.cn
+  - +.flashcat.cloud
+  - web.cdn.openinstall.io
+  - +.xiaoeknow.com
+
+  # ── 交通卡、车机 ──
+  - +.snowballtech.com
+  - +.bmw-afc.com.cn
+
+  # ── iOS 装机工具（续） ──
+  - +.udids.cn
+  - +.irisjade.cn
+
+  # ── 比价狗（比价浏览器插件） ──
+  - +.bijiago.com
+
+  # ── 支付宝里打开的活动页 ──
+  - +.iyoudui.cn
+  - +.iyoudui.com
+  - +.19ego.cn
+  - +.cloudstatic.cn
+
+  # ── 下载更新域名（移动、白山云 CDN），归属未知；只见 iPhone 连 ──
+  - +.jsszftj.cn
+  - +.ankltoken.com
+  - +.gxcould.com
+  - +.lcftech.com
+
+  # ── 零散国内网站 ──
+  - +.51wnl-cq.com
+  - +.hitokoto.cn
+  - +.ouranic.cn
+  - +.zvo.cn
+  - +.wcode.net
+  - +.3rcd.com
+  - +.wangchujiang.com
+  - +.taoke-cn.cn
+  - +.tujidu.com
+  - +.90dao.com
+  - +.ziyuanhezi.cn
+  - +.qmsjmfb.com
+  - +.aa1.cn
+  - +.dafork.com
+  - +.timbrd.com
+  - +.vlink.cc
+  - +.vlinkx.cn
+  - +.uouin.com
+  - +.chinac.com
+  - +.zhinengxiyifang.cn

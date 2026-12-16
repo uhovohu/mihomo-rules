@@ -5,3 +5,7 @@ payload:
   # ── EasyInternet 机场 ──
   - +.epayudt.com          # 付款接口
   - +.5bx6h.net            # 付款跳转页
+
+  # ── 其他机场 ──
+  - +.berrypass.net
+  - +.xn--9kqz23b19z.com

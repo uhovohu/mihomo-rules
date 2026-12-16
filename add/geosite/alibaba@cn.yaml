@@ -62,3 +62,20 @@ payload:
   - +.qoder.com.cn
   - +.modelscope.cn        # 魔搭社区
   - +.modelscope.com
+
+  # ── 国内 CDN 别名（续） ──
+  - +.taobao.com.w.cdngslb.com
+  - +.alicdn.com.w.cdngslb.com
+  - +.amap.com.w.cdngslb.com
+  - +.alibabausercontent.com.w.cdngslb.com
+  - +.taobao.com.queniuak.com
+  - +.elemecdn.com.queniuak.com
+
+  # ── 其他阿里产品 ──
+  - +.alipaycloudrun.com.cn
+  - +.unifycarbon.com
+  - +.tao.co
+  - +.alcasset.com
+  - +.marmot-cloud.com
+  - +.yuque.com
+  - +.nlark.com

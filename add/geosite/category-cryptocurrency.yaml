@@ -52,3 +52,7 @@ payload:
   - +.sosovalue.com        # SoSoValue ETF 数据
   - +.farside.co.uk        # Farside ETF 资金流
   - +.tftc.io              # TFTC 比特币资讯
+
+  # ── 币圈网站 ──
+  - +.maicoin.com
+  - +.tiabtc.com

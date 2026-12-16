@@ -4,3 +4,6 @@ payload:
 
   # ── 百度网盘（上游 baidu 没收，原在国内网盘合集里）──
   - +.baidupan.com
+
+  # ── 百度百科香港域名 ──
+  - +.baidu.hk

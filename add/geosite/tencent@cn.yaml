@@ -5,3 +5,10 @@ payload:
   - +.dnspub.com       # DNSPod
   - +.imtmp.net        # 腾讯 IM
   - +.tdnsvod1.cn      # 腾讯视频调度
+
+  # ── 腾讯在别家 CDN 上的别名 ──
+  - +.qq.com.w.kunluncan.com
+  - +.gtimg.com.volcgslb.com
+
+  # ── 腾讯云 EdgeOne 网页监测 ──
+  - +.teo-rum.com

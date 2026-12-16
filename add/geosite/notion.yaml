@@ -1,3 +1,7 @@
 payload:
   # ── 日志上报（Splunk 的 Notion 专属地址）──
   - http-inputs-notion.splunkcloud.com
+
+  # ── Notion 调用的第三方服务 ──
+  - o324374.ingest.sentry.io
+  - +.gist.build
