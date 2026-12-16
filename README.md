@@ -142,7 +142,7 @@ rule-providers:
 | theboringcompany | The Boring Company | 上游 |
 | netflix | Netflix | 上游 |
 | primevideo | Prime Video | 上游 |
-| twitch | Twitch | 上游 |
+| twitch | Twitch，含 Kick | 上游 |
 | dazn | DAZN 体育直播 | 上游 |
 | hbo | HBO、Max | 上游 |
 | vimeo | Vimeo | 上游 |
