@@ -83,9 +83,6 @@ payload:
   # ── 广告追踪：高德地图带的 ──
   - +.qchannel03.cn                              # 广告追踪
 
-  # ── 支付宝里打开的页面 ──
-  - +.iyoudui.cn
-  - +.iyoudui.com
-  - +.19ego.cn
-  - +.cloudstatic.cn
-  - +.lepudding.com
+  # ── 支付宝里加载的，归属未查实 ──
+  - +.cloudstatic.cn        # 支付宝里加载，像是小程序托管
+  - +.lepudding.com         # 支付宝里加载的视频

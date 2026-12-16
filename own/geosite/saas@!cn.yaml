@@ -216,3 +216,6 @@ payload:
 
   # ── SaleSmartly（网页在线客服） ──
   - +.salesmartly.com
+
+  # ── 网易七鱼国际版（网页在线客服，服务器在新加坡） ──
+  - +.aiconn.com

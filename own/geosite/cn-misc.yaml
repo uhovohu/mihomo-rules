@@ -422,3 +422,8 @@ payload:
   # ── 归属未知：邮件回调地址，只见邮件 App 连；effirst 归属也未知 ──
   - +.suredeliverses.com
   - +.effirst.com
+
+  # ── 独立活动网站，从支付宝里打开 ──
+  - +.iyoudui.cn
+  - +.iyoudui.com
+  - +.19ego.cn
