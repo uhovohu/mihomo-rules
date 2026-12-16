@@ -467,20 +467,6 @@ payload:
   - +.sftcdn.net
   - +.avcdn.net
 
-  # ── Claude 连接器目录里各家的图标 ──
-  - +.ringcentral.com
-  - +.pga.com
-  - +.metricool.com
-  - +.myclickfunnels.com
-  - +.padlet.net
-  - +.filevineapp.com
-  - +.pennylane.com
-  - +.pilot.com
-  - +.subtotal.com
-  - +.zohostratus.com
-  - +.vidiq.com
-  - +.buffer.com
-
   # ── giffgaff 营销邮件图片 ──
   - giffgaffltd-mid-prod2-res.adobe-campaign.com
 

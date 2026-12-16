@@ -64,3 +64,19 @@ payload:
   # ── Bun（JS 运行时；Anthropic 收购） ──
   - +.bun.sh
   - +.bun.com
+
+  # ── Claude App 连接器目录里各家的图标 ──
+  - agents.myclickfunnels.com
+  - app.subtotal.com
+  - assets-developers.ringcentral.com
+  - downloads.buffer.com
+  - mcp.pennylane.com
+  - metricool.com
+  - netstorage.ringcentral.com
+  - padlet.net
+  - partners.vidiq.com
+  - qbo-connector.meridian.pilot.com
+  - us-shard-b.filevineapp.com
+  - www.pga.com
+  - zohomcp-development.zohostratus.com
+  - ask.cna.com.tw

@@ -344,12 +344,6 @@ payload:
   # ── 比价狗（比价浏览器插件） ──
   - +.bijiago.com
 
-  # ── 支付宝里打开的活动页 ──
-  - +.iyoudui.cn
-  - +.iyoudui.com
-  - +.19ego.cn
-  - +.cloudstatic.cn
-
   # ── 零散国内网站 ──
   - +.51wnl-cq.com
   - +.hitokoto.cn
@@ -390,16 +384,6 @@ payload:
   - +.xm003.com
   - +.kmdian.com
 
-  # ── SaleSmartly 在线客服（服务器在国内） ──
-  - salesmartly.com
-  - www.salesmartly.com
-  - api.salesmartly.com
-  - assets.salesmartly.com
-  - client.salesmartly.com
-  - events.salesmartly.com
-  - msg.salesmartly.com
-  - plugin-code.salesmartly.com
-
   # ── 云手机、网站统计（服务器在国内） ──
   - +.duoplus.net
   - +.data4.net
@@ -421,4 +405,3 @@ payload:
   - +.videoku.net
   - +.eruptdm.com
   - +.lnk0.com
-  - +.lepudding.com

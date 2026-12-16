@@ -13,8 +13,3 @@ payload:
 
   # ── MiniMax ──
   - +.minimax.cn
-
-  # ── AI 社区、中转站的资源（服务器在国内） ──
-  - +.thinkinai.xyz
-  - +.vibefriends.com
-  - +.wlai.vip
