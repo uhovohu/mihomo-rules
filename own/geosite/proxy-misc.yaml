@@ -98,10 +98,6 @@ payload:
 
   # ── Parallels Desktop（虚拟机软件：登录、更新）──
   - +.parallels.com
-  - +.parallels.cn
-
-  # ── 归属未知：邮件回调地址（腾讯云新加坡加速）；目前只见邮件 App 连 ──
-  - +.suredeliverses.com
 
   # ── Affinity（Canva 旗下设计软件：登录、更新、配置）──
   - +.affinity.studio
@@ -189,7 +185,6 @@ payload:
   - +.f1shyu.com
   - +.cirg.org
   - +.yahooapis.jp
-  - +.effirst.com
   - +.dv.tech
 
   # ── PopClip（Mac 划词工具）──
@@ -200,7 +195,6 @@ payload:
   - +.typefaceapp.com
 
   # ── NuPhy 键盘驱动 ──
-  - +.nuphyio.com
   - +.nuphy.io             # NuPhy 官网
   - +.nuphy.com
   - nuphy-store.myshopify.com   # NuPhy 官方商店
@@ -209,18 +203,12 @@ payload:
   - +.airdroid.com
 
   # ── 字体站（下载站、字库厂商）──
-  - +.fontge.com
   - +.mostfont.com
   - +.fontpark.net
   - +.fontpark.com
   - +.freefonts.top
-  - +.ttfont.com
-  - +.ztxz.net
   - +.yofont.com
-  - +.fontru.com
   - +.zhaozi.org
-  - +.meishuzi.com
-  - +.0font.com
   - +.cnprint.org
   - +.zmthome.com
   - +.moxiangfont.com      # 墨香字体（国内站，服务器在香港）
@@ -252,8 +240,6 @@ payload:
   - +.pansou.app
   - +.haisou.cc
   - +.haisou.win
-  - +.shenzjd.com
-  - +.30405.com
 
   # ── iOS 越狱、装机工具（海外）──
   - +.twoyi.app
@@ -549,3 +535,6 @@ payload:
 
   # ── 零散海外网站（五） ──
   - +.delve.co
+
+  # ── ArcZip 解压软件 ──
+  - +.arczip.app

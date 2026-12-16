@@ -38,9 +38,6 @@ payload:
   # ── 律动 BlockBeats（币圈资讯 App，服务器在国内）──
   - +.blockbeats.cn
 
-  # ── ArcZip 解压软件 ──
-  - +.arczip.app
-
   # ── OPPO 商城 / 欢太 ──
   - +.oppo.com
   - +.oppo.cn
@@ -405,3 +402,23 @@ payload:
   - +.videoku.net
   - +.eruptdm.com
   - +.lnk0.com
+
+  # ── 字体站（国内，三） ──
+  - +.0font.com
+  - +.fontru.com
+  - +.meishuzi.com
+  - +.fontge.com
+  - +.ttfont.com
+  - +.ztxz.net
+
+  # ── 网盘搜索、软件下载 ──
+  - +.shenzjd.com
+  - +.30405.com
+
+  # ── Parallels 中国站、NuPhy 键盘驱动国内站 ──
+  - +.parallels.cn
+  - +.nuphyio.com
+
+  # ── 归属未知：邮件回调地址，只见邮件 App 连；effirst 归属也未知 ──
+  - +.suredeliverses.com
+  - +.effirst.com
