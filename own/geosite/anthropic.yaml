@@ -64,3 +64,19 @@ payload:
   # ── Bun（JS 运行时；Anthropic 收购） ──
   - +.bun.sh
   - +.bun.com
+
+  # ── Claude 连接器列表加载的各家图标（独立公司，目前只见 Claude 的 App 连；有自己分组的不放这里）──
+  - assets-developers.ringcentral.com        # RingCentral，企业云电话、会议
+  - netstorage.ringcentral.com               # 同上
+  - metricool.com                            # Metricool，社交媒体排期、数据
+  - www.pga.com                              # 美国职业高尔夫协会
+  - zohomcp-development.zohostratus.com      # Zoho，办公、客户管理软件
+  - agents.myclickfunnels.com                # ClickFunnels，营销建站
+  - downloads.buffer.com                     # Buffer，社交媒体排期
+  - padlet.net                               # Padlet，在线协作白板
+  - us-shard-b.filevineapp.com               # Filevine，律所案件管理
+  - mcp.pennylane.com                        # Pennylane，法国的财务软件
+  - qbo-connector.meridian.pilot.com         # Pilot，代理记账
+  - app.subtotal.com                         # Subtotal，零售购物数据
+  - partners.vidiq.com                       # vidIQ，YouTube 运营工具
+  - ask.cna.com.tw                           # 台湾中央社

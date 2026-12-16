@@ -387,7 +387,6 @@ payload:
   - +.cht.com.tw
   - +.chtapps.com
   - +.hinet.net
-  - +.cna.com.tw
   - +.edu.tw
   - +.gov.tw
   - +.gs1.com.tw
@@ -538,17 +537,3 @@ payload:
 
   # ── ArcZip 解压软件 ──
   - +.arczip.app
-
-  # ── 各家独立公司的服务，从 Claude 的 App 里加载到 ──
-  - +.ringcentral.com       # RingCentral，企业云电话、会议
-  - +.metricool.com         # Metricool，社交媒体排期、数据
-  - +.pga.com               # 美国职业高尔夫协会
-  - +.zohostratus.com       # Zoho，办公、客户管理软件的文件存储
-  - +.myclickfunnels.com    # ClickFunnels，营销建站
-  - +.buffer.com            # Buffer，社交媒体排期
-  - +.padlet.net            # Padlet，在线协作白板
-  - +.filevineapp.com       # Filevine，律所案件管理
-  - +.pennylane.com         # Pennylane，法国的财务软件
-  - +.pilot.com             # Pilot，代理记账
-  - +.subtotal.com          # Subtotal，零售购物数据
-  - +.vidiq.com             # vidIQ，YouTube 运营工具
