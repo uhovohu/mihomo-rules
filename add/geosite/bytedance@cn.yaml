@@ -252,3 +252,6 @@ payload:
   - +.hnftcdn2.cn                                # 疑似 PCDN，跟抖音图片同时出现
   - +.cloudcsp.com                               # 疑似 PCDN，格式跟 hnftcdn2.cn 一样
   - +.yirujs.com                                 # 疑似 PCDN，跟抖音对端分配接口同时出现
+
+  # ── 疑似 PCDN：抖音连的（续） ──
+  - +.ks-live.com

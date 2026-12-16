@@ -182,7 +182,6 @@ payload:
   # ── 一加、ColorOS ──
   - +.oneplus.com
   - +.oneplus.cn
-  - +.oneplus.net
   - +.coloros.com
 
   # ── 搜款网 ──
@@ -236,7 +235,6 @@ payload:
   - +.iqiyipic.com
   - +.douyu.com
   - +.kuaikanmanhua.com
-  - +.senmuse.com
 
   # ── 影视站资源（从影视站点开） ──
   - +.lkkwip.cn
@@ -244,13 +242,9 @@ payload:
   # ── 论坛 ──
   - +.52pojie.cn
   - +.chiphell.com
-  - +.chongbuluo.com
   - +.watcha.cn
 
   # ── 字体站（国内，续） ──
-  - +.ziku.net.cn
-  - +.ztxz.org.cn
-  - +.ztxz.cc
   - +.zku.net
   - +.hellofont.cn
   - +.etrump.net
@@ -293,7 +287,6 @@ payload:
   - +.ypppt.com
   - +.ibaotu.com
   - +.aigei.com
-  - +.xdsucai.cn
   - +.psdee.com
   - +.lianty.cn
 
@@ -306,10 +299,8 @@ payload:
   - +.jbzj.com
 
   # ── Mac 软件站（国内，续） ──
-  - +.macwk.cn
   - +.lizhi.shop
   - +.paipay.net
-  - +.bjango.com
 
   # ── ATK、VXE 键鼠驱动 ──
   - +.atkgear.com
@@ -318,11 +309,8 @@ payload:
 
   # ── 公共图床（国内） ──
   - +.boltp.com
-  - +.imgs.ovh
   - +.cdn1.vip
-  - +.bmp.ovh
   - +.png.pub
-  - +.ogmua.cn
   - +.afdiancdn.com
 
   # ── 公共前端资源 CDN ──
@@ -369,12 +357,8 @@ payload:
   - +.zvo.cn
   - +.wcode.net
   - +.3rcd.com
-  - +.wangchujiang.com
   - +.taoke-cn.cn
   - +.tujidu.com
-  - +.90dao.com
-  - +.ziyuanhezi.cn
-  - +.qmsjmfb.com
   - +.aa1.cn
   - +.dafork.com
   - +.timbrd.com
@@ -401,3 +385,40 @@ payload:
   - +.rtbasia.com                                # RTBAsia 广告监测
   - +.ipinyou.com                                # 品友，广告投放
   - +.ctrmi.cn                                   # 央视市场研究，广告监测
+
+  # ── 卡网（服务器在国内） ──
+  - +.xm003.com
+  - +.kmdian.com
+
+  # ── SaleSmartly 在线客服（服务器在国内） ──
+  - salesmartly.com
+  - www.salesmartly.com
+  - api.salesmartly.com
+  - assets.salesmartly.com
+  - client.salesmartly.com
+  - events.salesmartly.com
+  - msg.salesmartly.com
+  - plugin-code.salesmartly.com
+
+  # ── 云手机、网站统计（服务器在国内） ──
+  - +.duoplus.net
+  - +.data4.net
+
+  # ── SenPlayer 的影片信息接口（深圳） ──
+  - scrape-sz.senmuse.com
+
+  # ── 芒果 TV ──
+  - +.hitv.com
+
+  # ── 字体站、软件站页面带的资源 ──
+  - +.tacool.com
+  - +.myseot.com
+  - +.bakstotre.com
+  - +.appmobile.cn
+
+  # ── 零散国内网站（续） ──
+  - nav.ourzhishi.top
+  - +.videoku.net
+  - +.eruptdm.com
+  - +.lnk0.com
+  - +.lepudding.com

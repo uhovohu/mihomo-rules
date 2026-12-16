@@ -324,8 +324,6 @@ payload:
   - +.maitg.com
   - +.888866.xyz
   - +.whiteaishop.com
-  - +.kmdian.com
-  - +.xm003.com
   - +.eo.mk
   - +.kavip.com
   - +.vpayfast.com
@@ -466,8 +464,6 @@ payload:
   - +.ferryremote.com
   - +.platerelay.app
   - +.argustask.com
-  - +.duoplus.net
-  - +.data4.net
   - +.sftcdn.net
   - +.avcdn.net
 
@@ -500,7 +496,6 @@ payload:
   - +.mxkeey.com
   - +.roughworks.ca
   - +.jonesand.ai
-  - +.ourzhishi.top
 
   # ── 零散海外网站（四） ──
   - +.ababtools.com
@@ -525,3 +520,46 @@ payload:
   # ── 广告追踪：Kick、CorelDRAW 网页带的 ──
   - +.cdndex.io                                  # 播放统计，Kick
   - +.mouseflow.com                              # 访客录屏统计，CorelDRAW 商店
+
+  # ── 中文字体站（服务器在海外） ──
+  - +.ziku.net.cn
+  - +.ztxz.cc
+  - +.ztxz.org.cn
+
+  # ── Mac 软件站（续，服务器在海外） ──
+  - +.macwk.cn
+  - +.bjango.com
+  - +.codedrink.com
+
+  # ── 图床（服务器在海外） ──
+  - +.imgs.ovh
+  - +.ogmua.cn
+  - +.bmp.ovh
+
+  # ── 中文网站（服务器在海外） ──
+  - +.90dao.com
+  - +.chongbuluo.com
+  - +.wangchujiang.com
+  - +.qmsjmfb.com
+  - +.xdsucai.cn
+  - +.ziyuanhezi.cn
+  - +.oneplus.net
+
+  # ── 同一网站里服务器在海外的部分（其余在 cn-misc） ──
+  - senmuse.com
+  - www.senmuse.com
+  - api-hk.senmuse.com
+  - img.tujidu.com
+  - ibaidu.tujidu.com
+  - +.api.translate.zvo.cn
+  - res.zvo.cn
+  - v1.hitokoto.cn
+  - www.hitokoto.cn
+  - duoplus.net
+  - ourzhishi.top
+
+  # ── iOS 签名工具（续） ──
+  - +.hbbz.top
+
+  # ── 零散海外网站（五） ──
+  - +.delve.co

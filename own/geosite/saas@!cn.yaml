@@ -168,7 +168,6 @@ payload:
   - +.helpscout.net
   - +.qualified.com
   - +.o11.tech
-  - +.salesmartly.com
   - +.bowerdesk.com
 
   # ── 网页视频播放 ──
@@ -210,3 +209,10 @@ payload:
 
   # ── 短链接 ──
   - +.tinyurl.com
+
+  # ── 网易七鱼国际版客服（服务器在新加坡） ──
+  - +.aiconn.com
+
+  # ── 短链接、网站托管 ──
+  - +.dubcdn.com
+  - +.nsvcs.net

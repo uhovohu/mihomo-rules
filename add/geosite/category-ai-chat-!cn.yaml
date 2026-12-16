@@ -106,7 +106,6 @@ payload:
   - +.text168.com
   - +.bytecatcode.org
   - +.lamclod.cn
-  - +.wlai.vip
   - +.200t.cn
   - +.cloudzone-api.cyou
   - +.lingsiai.vip
@@ -176,8 +175,6 @@ payload:
   - +.firecrawl.dev
   - +.apify.com
   - +.logicc.com
-  - +.thinkinai.xyz
-  - +.vibefriends.com
   - +.kuliko.ai
   - +.inkbox.ai
   - +.ample.computer
@@ -195,3 +192,6 @@ payload:
   - +.vibe.co                                    # 广告追踪，Devin
   - +.lfeeder.com                                # 访客追踪，Logicc
   - +.lf-discover.com                            # 访客追踪，Logicc
+
+  # ── AI 中转站（三） ──
+  - +.struggle.cloud
