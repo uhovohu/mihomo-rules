@@ -87,4 +87,7 @@ payload:
   - +.courier2-push-apple.com.akadns.net           # 苹果推送（正式环境，5223 端口）
   - +.ess-apple.com.akadns.net                     # 苹果 ESS 服务的 Akamai 别名
   - +.idms-apple.com.akadns.net                    # Apple ID 登录的 Akamai 别名
-  - mzstorekit.lb-apple.com.akadns.net             # App 内购 mzstorekit.itunes.apple.com 的 Akamai 别名
+  - +.lb-apple.com.akadns.net                      # 音乐资料库、天气地图、股市、App 内购等的 Akamai 别名
+  - +.gc-apple.com.akadns.net                      # Game Center 的 Akamai 别名
+  - +.gcsis-apple.com.akadns.net                   # 同上
+  - +.apple.com.edgesuite.net                      # Apple TV 接口 uts-api 等的 Akamai 别名
