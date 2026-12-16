@@ -79,3 +79,6 @@ payload:
   - +.marmot-cloud.com
   - +.yuque.com
   - +.nlark.com
+
+  # ── 广告追踪：高德地图带的 ──
+  - +.qchannel03.cn                              # 广告追踪

@@ -4,3 +4,6 @@ payload:
 
   # ── React 官网 ──
   - +.react.dev
+
+  # ── 广告追踪：Meta 官网带的 ──
+  - +.tiqcdn.com                                 # Tealium 网页标签

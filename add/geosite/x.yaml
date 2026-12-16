@@ -12,3 +12,6 @@ payload:
   # ── Grok App 用到的第三方服务 ──
   - +.hightouch-events.com        # Hightouch 事件收集；通用第三方服务（海外），目前只见 Grok 调用
   - +.braze.com                   # Braze 推送、站内消息；通用第三方服务（海外），目前只见 Grok 调用
+
+  # ── 广告追踪：Grok App 带的 ──
+  - api.mixpanel.com                             # Mixpanel 使用统计；通用第三方服务（海外），目前只见 Grok 调用

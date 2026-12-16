@@ -509,3 +509,19 @@ payload:
   - +.pointerpointer.com
   - +.mefun.org
   - +.toss.im
+
+  # ── 广告追踪：中华电信网页带的 ──
+  - +.taboola.com                                # 广告
+  - +.criteo.com                                 # 广告
+  - +.appier.net                                 # 广告
+  - +.ad2iction.com                              # 广告
+  - +.adgeek.net                                 # 广告
+  - +.aotter.net                                 # 广告
+  - +.aottercdn.com                              # 广告
+  - +.flvcdn.net                                 # 广告标签
+  - +.vm5apis.com                                # 广告
+  - +.ctolabperfstats.com                        # 广告统计
+
+  # ── 广告追踪：Kick、CorelDRAW 网页带的 ──
+  - +.cdndex.io                                  # 播放统计，Kick
+  - +.mouseflow.com                              # 访客录屏统计，CorelDRAW 商店

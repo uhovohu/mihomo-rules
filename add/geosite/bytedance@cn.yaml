@@ -231,3 +231,24 @@ payload:
   - +.ankltoken.com
   - +.gxcould.com
   - +.lcftech.com
+
+  # ── 广告追踪：穿山甲在别家 CDN 上的别名（起点读书、联通、哈啰、菜鸟、微店、支付宝里的字节广告） ──
+  - +.pangolin-sdk-toutiao.com.queniuyk.com      # 广告追踪，七牛 CDN
+  - +.pangolin-sdk-toutiao.com.*.queniuck.com    # 广告追踪，七牛 CDN，中间一段是随机编码
+  - +.pangolin-sdk-toutiao1.com.queniuiq.com     # 广告追踪，七牛 CDN
+  - +.pangolin-sdk-toutiao.com.w.cdngslb.com     # 广告追踪，阿里云 CDN
+  - +.pangolin-sdk-toutiao1.com.w.cdngslb.com    # 广告追踪，阿里云 CDN
+  - +.pglstatp-toutiao.com.queniuuf.com          # 广告素材，七牛 CDN
+
+  # ── 疑似 PCDN：抖音连的 ──
+  - +.ldhy.click                                 # 疑似 PCDN，域名里写着对方 IP，8043 端口
+  - +.lyxen.cn                                   # 疑似 PCDN，乱码子域名，16723 端口
+  - +.norglo.cn                                  # 疑似 PCDN，跟 lyxen.cn 同一种乱码，16718 端口
+  - +.norglo.com                                 # 疑似 PCDN，同上
+  - +.beta456.com                                # 疑似 PCDN，同一种乱码，16718、16723 端口
+  - +.pureniox.cn                                # 疑似 PCDN，10443 端口
+  - +.pureniox.com                               # 疑似 PCDN，同一种乱码，16723 端口
+  - +.bvmlt.top                                  # 疑似 PCDN，格式跟 ldhy.click 一样；哪个 App 连的没查到
+  - +.hnftcdn2.cn                                # 疑似 PCDN，跟抖音图片同时出现
+  - +.cloudcsp.com                               # 疑似 PCDN，格式跟 hnftcdn2.cn 一样
+  - +.yirujs.com                                 # 疑似 PCDN，跟抖音对端分配接口同时出现

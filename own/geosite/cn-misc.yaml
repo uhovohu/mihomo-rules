@@ -386,3 +386,18 @@ payload:
 
   # ── 抖音里打开的网页 ──
   - +.jishitailai.com
+
+  # ── 广告追踪：哈啰、微店带的 ──
+  - +.tobidad.cn                                 # 广告 SDK
+
+  # ── 广告追踪：抖音、QQ 音乐都带的 ──
+  - +.miaozhen.com                               # 秒针，广告监测
+
+  # ── 广告追踪：哪个 App 带的还没查到 ──
+  - +.mentamob.com                               # 广告 SDK
+  - +.yunxish.com                                # 广告 SDK，跟 mentamob.com 同时出现
+  - +.iggrowth.cn                                # 广告 SDK，跟 mentamob.com 同时出现
+  - +.igame58.com                                # 广告或小游戏上报
+  - +.rtbasia.com                                # RTBAsia 广告监测
+  - +.ipinyou.com                                # 品友，广告投放
+  - +.ctrmi.cn                                   # 央视市场研究，广告监测

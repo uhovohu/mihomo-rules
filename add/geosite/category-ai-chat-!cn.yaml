@@ -187,3 +187,11 @@ payload:
   - +.supraise.com
   - +.athletedata.health
   - +.cursorai.art
+
+  # ── 广告追踪：Devin、Logicc 网页带的 ──
+  - +.unifyintent.com                            # 广告追踪，Devin
+  - +.cr-relay.com                               # 广告追踪，Devin
+  - +.trkn.us                                    # 广告追踪，Devin
+  - +.vibe.co                                    # 广告追踪，Devin
+  - +.lfeeder.com                                # 访客追踪，Logicc
+  - +.lf-discover.com                            # 访客追踪，Logicc

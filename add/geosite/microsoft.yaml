@@ -158,3 +158,6 @@ payload:
   # ── TypeScript、Playwright ──
   - +.typescriptlang.org
   - +.playwright.dev
+
+  # ── 广告追踪：MSN 网页带的 ──
+  - +.mediago.io                                 # MediaGo 广告
