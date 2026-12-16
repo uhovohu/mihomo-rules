@@ -314,6 +314,9 @@ payload:
 
   # ── 卡网、账号商店 ──
   - +.uu.delivery
+  - +.bzstnw.com           # uu.delivery 页面的图片、脚本（以下同）
+  - +.data-2219.com
+  - +.readthedoc.net
   - +.gmail6666.com
   - +.xuyaoyanjiu.com
   - +.xuyaoyanjiu.top

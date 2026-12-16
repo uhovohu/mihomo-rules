@@ -119,9 +119,6 @@ payload:
   - +.ldxp.cn              # 链动小铺
   - +.dittocdn.com         # 跟这两个站同时出现，应是图片源
 
-  # ── 归属未知：下载更新域名（移动 CDN）；目前只见 iPhone 连 ──
-  - +.hbttl.cn
-
   # ── 归属未知：园林绿化公司网站；只见 iPhone 连过一次 ──
   - +.baixingyllh.com
 
@@ -365,12 +362,6 @@ payload:
   - +.19ego.cn
   - +.cloudstatic.cn
 
-  # ── 下载更新域名（移动、白山云 CDN），归属未知；只见 iPhone 连 ──
-  - +.jsszftj.cn
-  - +.ankltoken.com
-  - +.gxcould.com
-  - +.lcftech.com
-
   # ── 零散国内网站 ──
   - +.51wnl-cq.com
   - +.hitokoto.cn
@@ -392,3 +383,6 @@ payload:
   - +.uouin.com
   - +.chinac.com
   - +.zhinengxiyifang.cn
+
+  # ── 抖音里打开的网页 ──
+  - +.jishitailai.com

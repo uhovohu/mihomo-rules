@@ -224,3 +224,10 @@ payload:
   - +.77hd.com
   - +.qmhd87.com
   - +.gravity-engine.com
+
+  # ── 抖音的下载更新域名（移动、白山云 CDN）──
+  - +.hbttl.cn
+  - +.jsszftj.cn
+  - +.ankltoken.com
+  - +.gxcould.com
+  - +.lcftech.com

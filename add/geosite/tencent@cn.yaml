@@ -12,3 +12,6 @@ payload:
 
   # ── 腾讯云 EdgeOne 网页监测 ──
   - +.teo-rum.com
+
+  # ── 腾讯设备识别（QQ 调用）──
+  - +.tencenttds.com
