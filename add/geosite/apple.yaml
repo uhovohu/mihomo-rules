@@ -21,6 +21,7 @@ payload:
   - +.apple.com.cdn20.com
   - +.apple.com.mwcloudcdn.com
   - +.apple.com.mwcname.com
+  - +.cdn-apple.com.mwcname.com         # 系统更新下载
   - k128.gslb.ksyuncdn.com              # 金山云 CDN 上的苹果
   - k128-inapp.gslb.ksyuncdn.com        # 金山云 CDN 上的苹果（App 内购）
   - k128-mzstatic.gslb.ksyuncdn.com     # 金山云 CDN 上的苹果（App Store 图片）
@@ -31,6 +32,7 @@ payload:
   - g-page-h2.gslb.ksyuncdn.com         # 金山云 CDN 上的苹果
   - g-page-quic.gslb.ksyuncdn.com       # 金山云 CDN 上的苹果
   - +.apple.com.download.ks-cdn.com     # 金山云 CDN 上的苹果（中间一跳）
+  - +.cdn-apple.com.download.ks-cdn.com # 同上（系统更新下载）
   - appledownload.qtlcdn.com            # 网宿 CDN 上的苹果（软件下载）
   - applemapng.qtlcdn.com               # 网宿 CDN 上的苹果（地图）
   - bag.itunes.qtlcdn.com               # 网宿 CDN 上的苹果（iTunes 配置）

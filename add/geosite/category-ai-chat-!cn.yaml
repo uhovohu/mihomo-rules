@@ -17,6 +17,8 @@ payload:
   # ── 其他 AI ──
   - +.together.xyz          # Together AI 接口
   - +.poke.com              # Poke，通过 iMessage 聊天的 AI 助手
+  - +.models.dev            # 各家模型参数、价格目录
+  - kelivo.psycheas.top     # Kelivo，AI 聊天客户端
 
   # ── DeepL 翻译 ──
   - +.deepl.com

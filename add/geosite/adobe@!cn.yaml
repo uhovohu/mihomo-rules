@@ -5,3 +5,7 @@ payload:
 
   # ── Photoshop 的报错上报（带专属编号）──
   - o1383653.ingest.us.sentry.io
+
+  # ── 内容凭证（图片来源标记，Photoshop 会连）──
+  - +.contentcredentials.org
+  - +.contentauthenticity.org

@@ -52,6 +52,8 @@ payload:
   - +.volxnet.com
   - +.wufehorag.com
   - +.zelvnet.com
+  - +.caelovia.com
+  - +.lidewuf.com
 
   # ── 博客 ──
   - +.wildprobe.com        # 野生网管 网络博客
@@ -142,6 +144,8 @@ payload:
   - +.mac-stats.com        # Stats 状态栏监控
   - +.statspace.app
   - +.macstories.net       # Mac 资讯
+  - +.coreldraw.app        # CorelDRAW 云服务
+  - +.corelstore.com       # CorelDRAW 商店
 
   # ── 遥控搭子（蓝牙遥控器做语音输入键）──
   - +.zfdang.com
@@ -298,3 +302,10 @@ payload:
   # ── PikPak 网盘 ──
   - +.mypikpak.com
   - +.pikpak.io
+
+  # ── 卡网 ──
+  - +.openprice.cc
+
+  # ── iOS 签名工具 ──
+  - +.sign.lc
+  - +.0x0x0.cc.cd          # 跟 sign.lc 同时出现

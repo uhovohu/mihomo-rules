@@ -40,6 +40,8 @@ payload:
   - +.fingerprint.com       # Fingerprint 设备指纹
   - +.fpjs.io               # Fingerprint 接口
   - +.fpjscdn.net           # Fingerprint 脚本
+  - +.fpcdn.io              # Fingerprint 脚本
+  - +.fptls.com             # Fingerprint 设备识别
 
   # ── 机器人检测 ──
   - +.px-cdn.net            # PerimeterX（HUMAN）
