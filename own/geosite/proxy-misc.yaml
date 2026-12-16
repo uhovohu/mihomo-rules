@@ -308,3 +308,6 @@ payload:
   # ── iOS 签名工具 ──
   - +.sign.lc
   - +.0x0x0.cc.cd          # 跟 sign.lc 同时出现
+
+  # ── Kick 直播 ──
+  - +.kick.com
