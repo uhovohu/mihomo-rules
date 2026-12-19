@@ -12,6 +12,7 @@ payload:
   - +.cdn.anthropic.com                 # Anthropic CDN 资源
   - +.anthropic.com.cdn.cloudflare.net  # Cloudflare CDN 节点
   - +.servd-anthropic-website.b-cdn.net # BunnyCDN 静态资源
+  - claude-public-asset.s3-us-west-2.amazonaws.com  # Claude 公共素材（亚马逊 S3）
 
   # ── Claude 用到的第三方服务 ──
   - +.statsigapi.net           # 功能开关 / AB 测试
